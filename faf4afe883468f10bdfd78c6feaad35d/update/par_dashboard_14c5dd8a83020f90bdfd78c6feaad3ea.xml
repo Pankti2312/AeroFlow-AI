@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description>Real-time operational dashboard for monitoring flight disruptions, passenger recovery requests, ground task assignments, notifications, and airline operations.</description>
+        <experience/>
+        <grid>48</grid>
+        <name>AeroFlow AI Operations Dashboard</name>
+        <ready_to_migrate>Not Applicable</ready_to_migrate>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 10:40:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>14c5dd8a83020f90bdfd78c6feaad3ea</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>AeroFlow AI Operations Dashboard</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name>par_dashboard_14c5dd8a83020f90bdfd78c6feaad3ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 12:58:32</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+</record_update>

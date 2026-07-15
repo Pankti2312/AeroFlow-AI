@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="ae478f1583c28f50bdfd78c6feaad3f9" label="Passenger Notification" max_length="40" name="x_1920019_aerofl_0_passenger_notification" type="collection">
+        <element choice="1" label="Notification Type" max_length="40" name="notification_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Recovery Rejected" value="Recovery Rejected"/>
+                <element inactive_on_update="false" label="Boarding Reminder" value="Boarding Reminder"/>
+                <element inactive_on_update="false" label="Flight Cancellation" value="Flight Cancellation"/>
+                <element inactive_on_update="false" label="Recovery Approved" value="Recovery Approved"/>
+                <element inactive_on_update="false" label="Flight Delay" value="Flight Delay"/>
+                <element inactive_on_update="false" label="Gate Change" value="Gate Change"/>
+            </choice>
+        </element>
+        <element label="Sent On" max_length="40" name="sent_on" type="glide_date_time"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Read" value="Read"/>
+                <element inactive_on_update="false" label="Sent" value="Sent"/>
+                <element inactive_on_update="false" label="Failed" value="Failed"/>
+                <element inactive_on_update="false" label="Pending" value="Pending"/>
+            </choice>
+        </element>
+        <element label="Passenger " max_length="32" name="passenger" reference="x_1920019_aerofl_0_passenger" type="reference"/>
+        <element label="Read" max_length="40" name="read" type="boolean"/>
+        <element label="Message" max_length="8000" name="message" type="html"/>
+        <element label="Subject" max_length="40" name="subject" type="string"/>
+        <element label="Flight" max_length="32" name="flight" reference="x_1920019_aerofl_0_flight" type="reference"/>
+        <index name="index">
+            <element name="flight"/>
+        </index>
+        <index name="index2">
+            <element name="passenger"/>
+        </index>
+    </element>
+</database>

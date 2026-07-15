@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8fb90e4183c6c750bdfd78c6feaad3e0" label="Ground Task" max_length="40" name="x_1920019_aerofl_0_ground_task" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Scheduled Start" max_length="40" name="scheduled_start" type="glide_date_time"/>
+        <element choice="1" label="Assigned Team" max_length="40" name="assigned_team" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Catering Team" value="Catering Team"/>
+                <element inactive_on_update="false" label="Cleaning Team" value="Cleaning Team"/>
+                <element inactive_on_update="false" label="Fuel Team" value="Fuel Team"/>
+                <element inactive_on_update="false" label="Baggage Team" value="Baggage Team"/>
+                <element inactive_on_update="false" label="Maintenance Team" value="Maintenance Team"/>
+                <element inactive_on_update="false" label="Security Team" value="Security Team"/>
+            </choice>
+        </element>
+        <element label="Actual Start" max_length="40" name="actual_start" type="glide_date_time"/>
+        <element label="Flight" max_length="32" name="flight" reference="x_1920019_aerofl_0_flight" type="reference"/>
+        <element label="Airport" max_length="32" name="airport" reference="x_1920019_aerofl_0_airport" type="reference"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Progress" value="In Progress"/>
+                <element inactive_on_update="false" label="Pending" value="Pending"/>
+                <element inactive_on_update="false" label="Completed" value="Completed"/>
+                <element inactive_on_update="false" label="Cancelled" value="Cancelled"/>
+                <element inactive_on_update="false" label="Assigned" value="Assigned"/>
+            </choice>
+        </element>
+        <element choice="1" label="Task Type" max_length="40" name="task_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Maintenance Inspection" value="Maintenance Inspection"/>
+                <element inactive_on_update="false" label="Baggage Loading" value="Baggage Loading"/>
+                <element inactive_on_update="false" label="Catering" value="Catering"/>
+                <element inactive_on_update="false" label="Cabin Inspection" value="Cabin Inspection"/>
+                <element inactive_on_update="false" label="Refueling" value="Refueling"/>
+                <element inactive_on_update="false" label="Baggage Unloading" value="Baggage Unloading"/>
+                <element inactive_on_update="false" label="Aircraft Cleaning" value="Aircraft Cleaning"/>
+                <element inactive_on_update="false" label="Security Check" value="Security Check"/>
+            </choice>
+        </element>
+        <element choice="1" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" value="Medium"/>
+                <element inactive_on_update="false" label="High" value="High"/>
+                <element inactive_on_update="false" label="Low" value="Low"/>
+                <element inactive_on_update="false" label="Critical" value="Critical"/>
+            </choice>
+        </element>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Scheduled End" max_length="40" name="scheduled_end" type="glide_date_time"/>
+        <element label="Actual End" max_length="40" name="actual_end" type="glide_date_time"/>
+        <element label="Remarks" max_length="4000" name="remarks" type="journal_input"/>
+        <index name="index">
+            <element name="airport"/>
+        </index>
+        <index name="index2">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index3">
+            <element name="flight"/>
+        </index>
+    </element>
+</database>

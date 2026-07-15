@@ -1,0 +1,1180 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=156873000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates passenger recovery when a flight is disrupted.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>flight_disruption_recovery_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.status","label":"Trigger - Record Created➛Flight Disruption Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"status","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","reference":false,"missing":false,"value":""},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":-1.0,"label":"Closed","image":"","selected":false,"used":false,"rawLabel":"Closed","reference":false,"missing":false,"value":"Closed"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Investigating"}},"sequence":-1.0,"label":"Investigating","image":"","selected":false,"used":false,"rawLabel":"Investigating","reference":false,"missing":false,"value":"Investigating"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":-1.0,"label":"Open","image":"","selected":false,"used":false,"rawLabel":"Open","reference":false,"missing":false,"value":"Open"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Resolved"}},"sequence":-1.0,"label":"Resolved","image":"","selected":false,"used":false,"rawLabel":"Resolved","reference":false,"missing":false,"value":"Resolved"}],"usedInstances":{"d99368a1-74e3-4a6d-8a65-de93969aad5b":["request_status"]}},{"name":"Created_1.current.notes","label":"Trigger - Record Created➛Flight Disruption Record➛Notes","reference":"","reference_display":"Notes","type":"html","base_type":"html","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"notes","usedInstances":{"d99368a1-74e3-4a6d-8a65-de93969aad5b":["resolution_notes"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Flight Disruption Table","reference":"x_1920019_aerofl_0_flight_disruption","reference_display":"Flight Disruption","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.flight","label":"Trigger - Record Created➛Flight Disruption Record➛Flight","reference":"x_1920019_aerofl_0_flight","reference_display":"Flight","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"flight","usedInstances":{"148e026f-ab91-48c0-80e1-9bf4b16ad6cf":["record"],"43168b16-c649-4dce-bb81-29a0c761456f":[null],"d99368a1-74e3-4a6d-8a65-de93969aad5b":["flight"],"0f85edf0-9f00-423b-95fe-fdb877523540":["flight"],"abfabf49-e1d8-48cc-9e16-19a7fc05851a":["flight"],"67f7e2cc-a54f-4da4-9d06-97da103be5b9":["flight"],"b6ddb5ad-c5f8-4be7-a780-87a1909434d6":["flight"],"247546c8-422a-4d63-aefe-afffadae4457":["flight"]}},{"name":"928de8ea-2050-4a8d-97ea-4ad119b8e0da.item.passenger","label":"3➛Booking Record➛Passenger","reference":"x_1920019_aerofl_0_passenger","reference_display":"Passenger","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_booking","column_name":"passenger","usedInstances":{"ee2a3985-d22c-4d82-99f9-0448fbd106e5":["passenger"],"d99368a1-74e3-4a6d-8a65-de93969aad5b":["passenger"]}},{"name":"43168b16-c649-4dce-bb81-29a0c761456f.Records","label":"2 - Look Up Records➛Booking Records","reference":"x_1920019_aerofl_0_booking","reference_display":"Booking Records","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"928de8ea-2050-4a8d-97ea-4ad119b8e0da.item.flight","label":"3➛Booking Record➛Flight","reference":"x_1920019_aerofl_0_flight","reference_display":"Flight","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_booking","column_name":"flight","choices":[{"order":0.0}],"usedInstances":{"ee2a3985-d22c-4d82-99f9-0448fbd106e5":["flight"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Flight Disruption Record","reference":"x_1920019_aerofl_0_flight_disruption","reference_display":"Flight Disruption","type":"reference","base_type":"reference","usedInstances":{"0f85edf0-9f00-423b-95fe-fdb877523540":["flight"]},"attributes":{}},{"name":"Created_1.current.reason","label":"Trigger - Record Created➛Flight Disruption Record➛Reason","reference":"","reference_display":"Reason","type":"string","base_type":"string","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"reason","usedInstances":{"0f85edf0-9f00-423b-95fe-fdb877523540":["remarks"],"abfabf49-e1d8-48cc-9e16-19a7fc05851a":["remarks"]}}]</label_cache>
+        <master_snapshot>e863df9983c68f50bdfd78c6feaad339</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Flight Disruption Recovery Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>fec0288a838e8b90bdfd78c6feaad35e</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e65acb1183468f50bdfd78c6feaad308</sys_id>
+        <sys_mod_count>60</sys_mod_count>
+        <sys_name>Flight Disruption Recovery Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name>sys_hub_flow_e65acb1183468f50bdfd78c6feaad308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>638a8ac283824f90bdfd78c6feaad391</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1920019_aerofl_0_flight_disruption">status=Open<item display_value="Open" endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="Open"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fec0288a838e8b90bdfd78c6feaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:59</sys_updated_on>
+        <table>x_1920019_aerofl_0_flight_disruption</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>e65acb1183468f50bdfd78c6feaad308</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:59</sys_created_on>
+        <sys_id>b6c0288a838e8b90bdfd78c6feaad360</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:59</sys_updated_on>
+        <trigger display_value="">fec0288a838e8b90bdfd78c6feaad35e</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=e65acb1183468f50bdfd78c6feaad308^sys_idNOT INb6c0288a838e8b90bdfd78c6feaad360"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e65acb1183468f50bdfd78c6feaad308^sys_idNOT INa65a835183468f50bdfd78c6feaad3ec"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e65acb1183468f50bdfd78c6feaad308</id>
+        <name>Flight Disruption Recovery Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:22</sys_created_on>
+        <sys_id>a65a835183468f50bdfd78c6feaad3ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:14:22</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a65a835183468f50bdfd78c6feaad3ec"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e65acb1183468f50bdfd78c6feaad308^sys_idNOT IN617ac39183468f50bdfd78c6feaad306,997a839183468f50bdfd78c6feaad3a8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</model>
+        <model_id>e65acb1183468f50bdfd78c6feaad308</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_e65acb1183468f50bdfd78c6feaad308</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:50</sys_created_on>
+        <sys_id>617ac39183468f50bdfd78c6feaad306</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=617ac39183468f50bdfd78c6feaad306"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</model>
+        <model_id>e65acb1183468f50bdfd78c6feaad308</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_e65acb1183468f50bdfd78c6feaad308</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:50</sys_created_on>
+        <sys_id>997a839183468f50bdfd78c6feaad3a8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:47</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=997a839183468f50bdfd78c6feaad3a8"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e65acb1183468f50bdfd78c6feaad308^sys_idNOT IN057a0b5183468f50bdfd78c6feaad3b4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:48</sys_created_on>
+        <sys_id>057a0b5183468f50bdfd78c6feaad3b4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 12:00:08</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFdLHjKG/bOEEDbDeA420f0kCgJNImSpNeiVLiLvLvHepiy7o4diRvnadAJE2eOTxzZpjHHzpDHmb6lT5DHsP6QKdc4pAjNluvMAxLNexytFRzS8QDJEW41q9kGOOBTkKxnOHliiEJiwliEQyKMMChfmUO9ASxGD+so7sAdoLfp9vke+r5NHy/uKZjGYbpuAiHgjDXcAmj84V0AxqF8UpSwWE5fMBB6z/zX92mS7RJeYm/oCwIMdevHp8G+gqFcKBUYH5UpqhC5BMfORY2fNu0LQBgXQ5N78L2TCuwETYM2LDKTiUC2UDSNnz8IjEPcLBhpsZfiFFwz9l6s2IB9GdcLdFLRP+F3S8NtY5gwO7jbG7z6eacZMP+QlAf32dkpCMZzmxSsHjJv2b4FZuYoJjJgk0YiSPYD68UZAUiR0QeFuJ5Whx4S3kaXT7JhI/Y5gtJGVIvljhShBPKgHo34yYScZiin95c308n7l+fZ9e/30zd6c3DbHp3PbuZ6K9pXO73WO2YIcyxuFk4rxsJ3FLM1AXyeOkBmoEe+SFdyc++pEmhw9fBVtvXggc0l0hF334xFe3qu4h+n8ANo1XifunEQuaRRDKO/o4Nww7uIbS6pI9W8MUFQgFGLQr2SEnBZQ4aQMoGOspx7tNyPnKImIeG8T/JOTes96r5GXEZuVK4KAjcEkuQ/LCxClEEmE2258E4nc8hAShfxTJ6U95ZbHWNv63uMOawhbu5obrGUyI3jH6hEeB7hAx9wN/j7Bo+gV2Rgrw8IvIlP2Aac01wzY9DYE1qcPFacZiWwlZiIXdLNM+ph40Z9mVJLeRbVP76g0YR5fNSMG1Y0gV1MGxdRlTYcRcMT32mf/1Kkko8XTPfNAnxMLGMscp707A9YhpjY4RIYBuGb5Uyvw6mFaWsCOYkDnBc/kepVNkBt1+lOAdvlHPlICknu3lQkKAkktvMdT/QzJ6gWQpaxS7to/xyI8tseLKrzn2h9dw1oCBB8IugiPGQruAAfyRMPIMTd/dGIkI8D0XMg6opqSM0Cn93VpzGFT3k/7MfxXaF9kt+qb+em0NuL6WQNeLrHrzRJqbn4CE2wBJtcENv5DiejyxCxhdjbJkVb9zCaMT2ITzxjWtPmnTT5o+NQk6a9H+EM3YAWHPJowF298dcmI3umM19DB98XmDuAtTQZcrpanY4ZzTAxVy/2V47Otnmd9eMJ5eOPzLHY38MbyDIeDLEHjKH1gg54wv7clTJ+BqUfTBlAzM/5WUUraMUSIsbfMumzuvRf0rZRlhKVY461/D05yg7r1Q+1Q1pqb+IUFPsanfbhdoDhmKYPpVPVdOFXNSqOSD5DcZ3kKjO8KvgnxrQnfAhxuGlcAhxLcjOrfeoKCrZvYTOrzM8vBw5xG72I+I0+dEWTDvMs+9FDpRC0iqqpqbk0MRMGvO7tYt4R25VZFJuL/b0P32RYvZOinU6UuzOPVeRi61P0veA/UD1Lm1Ceit6gmNXkEbbpkTL/1mJA81ba3KBgVsGXTacrCkYJ6wrWfdcq3owrOXNz8kKmrqTKikTocGEFv4UWk5T1Sq66fdtjYMxGo3slk7bqb6tmwC9gffsa9zREkmaFLe30B23b3XPxlJXSqhdRRxYxHqNurmSdYu6sZa9FXX3KrXvPwMNKM60/jz9B5YIPz0KIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e65acb1183468f50bdfd78c6feaad308^sys_idNOT IN0e3cc79d83468f50bdfd78c6feaad352,2640e40a838e8b90bdfd78c6feaad3e3,35bcd48a834e8b90bdfd78c6feaad3e5,52eb9486834e8b90bdfd78c6feaad3c2,666154c6834a8b90bdfd78c6feaad3ff,be1d439183868f50bdfd78c6feaad3ee,c9bac39183468f50bdfd78c6feaad380,e22d140e834e8b90bdfd78c6feaad311,efe7944e83ca8b90bdfd78c6feaad3c9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:22:31</sys_created_on>
+        <sys_id>0e3cc79d83468f50bdfd78c6feaad352</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>43168b16-c649-4dce-bb81-29a0c761456f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W32/aMBD+V1CeI+QUSlvetlaV9tBVaqu+dJPlxA5YNXbmOPwo4n/fOXYChZQCpdMm7Qnlzuf77rvvDj/NA06DfoDSLkIkOj0/Q6jTQajX6yQkiuNOL4lRfHoRhIEkIwYnc6UNNrOMgWlMRFHbSJ6AifI8E2T26D2kZVTrBezJkAuqmQz6Tz/DICMabjNMB/35mstejQWJmYDwy6Hiic20K8gq8B4QtR4cygbg5U8fMvvrlaYWSycM2NQwSRmkS4nIWRiMiKTEKD2rLZoReivF0jDk0sBtgT08zfkLXN05sedSBmUlzPnqT+w5cmaHIYfi5zX6mrUGgj1UtAiX51/sebJ+nrLVgGgB5FKWkkKYy8NyRvvmPLE5XYG3meEKWhx0LP0kFp6VRIliJL+7FgU1wscGZTnP1RsCK3IglmW2ebYbvjXp/VBN7irmr7kscXmnUAkR9RcxRvO4MJaXeZBSnHImKOZScGkzGV1YqTDBRpABj0iWcTnAmVZjXt4KtYzaAwEf7VSoieWCD2SbJLbyNoiItK/BflWaH4nmloUbuAaCQ5twCKE+H84TzTODJ5wOmFlmr05RZSZEPDf5vbrqGSrLCxalAPGvwlbsiPZc4bIt9oDL+QXwjpmnxXa8nL3kbOvsna7NmWvrijo2V8PBS+Ha9qVVSibcGVwVfGuV2Ypnb+H1m8H1XroclZqPth3O0X7boR6evWZncyisSD4wE58o/aZZe0+yjol3dNvd+p/Ri5Y6gO5gzXIgMF/RbYQQ2tRuFDrzYQL+Jg0blJXvCrGKvCHT1l2NsRG4FzCvc3j1do+m3u4fUW9FfOPWr/g/8tL/HIF/dPWeb3/2oKUSEiUpt4hWFZwKPhiaHwUE0/n8EjpsGMVROyk08GPazr9YbKp8j8gDn3ereHettTG4iYDqkbdqq14yRxwG9H+Z7671nXb2dhF042W/3XVLrU9xdHGCUHSBCdMqFRjhWKlnqG9T3V9rx2HifbC5Xz1DdsD9KnizDi/Z8nPt9YH++dfH37mdARAX0G3sSM9VoUtWxjgRRV46NJG5u+vgXf7zN0hAf3xpDwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0e3cc79d83468f50bdfd78c6feaad352"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:46:48</sys_created_on>
+        <sys_id>2640e40a838e8b90bdfd78c6feaad3e3</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>247546c8-422a-4d63-aefe-afffadae4457</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W70/bMBD9V6J8jqKkSUPab2iMbdKAaSC+UBpd4ktr4fyY7RQ61P99ZyftugIamiZNk+g33z3fvXd+sXvz6HLmTt0kxGA8CZMiCqNoFASjNA7zJMrDEYsAMXY9t4YKCakhF5jZheeuQHQm+JCFE9oVTjJA2ZQiC7KFbLqaZRrUHQEZV62A9fWA/2CTzlWfLJZcMIm1O7259dwWJBXXKN3p40FKr1vMBOQoqMaVIeKc90ReK+KXzS+IMl0OY41khlDgufigsWZI/UoQCj23gpqBbuTanWrZUUAisItarHeIJa81FXQN9kHx71Q9DQyuRJJWYJ/bLbNhWH24WDa8wItW86buI5bYkGxEV9XnvQgzZiyhE3o7Zop0iuphaygbEgOj8nLZ3H/dNjzltVU3JEVTgNitQGvJ806jMueBAisqlFXQtrxeZK1sVtxuJi6VvxC08EvR3FNTxRe1D4Uh7tOEwD+l+IkNX4PkRsUZlaHNG6s++9aZvr2OgXHWiyaAKiRv9TGVW+FAbuNt3cswmLx48GH+86CtYdWec0vBF0s964IgYo+P7+jsNLIs9ItO0my03+c3mzlw2TZyi5xtHT1zpzP35P3nmevN+qI2koajcQoxS6M4KY7GQc5KdpQWSYkALIpzC1drlXH2Svxmbj6lzJiz53AGZCusgQ7Q+VSrFu2k56DMgEmDRqieIq8ouodpntVzuVYaK+eYVbzmSktj7wOBSRom5dGkKAJIgzCJg7AYQxTlGMQ5xnFo4dapFm6kkhXloe7fl9nMW8kbyfW6p/qRzmOuNOhO9YEv5BSy4lxiBfJuF5RlIyun2pPOd0NyoKT7xSHJsrMflv/0inozxpsxemP84fOEFY1No9Mbynv1TbUtcMpRMPXM1bV9n4YG2WpoMLxR4d96o8IksL9/81L1PP+zh2rvP8MLT9btD4St4+hyCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2640e40a838e8b90bdfd78c6feaad3e3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:31:10</sys_created_on>
+        <sys_id>35bcd48a834e8b90bdfd78c6feaad3e5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>67f7e2cc-a54f-4da4-9d06-97da103be5b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WXU/bMBT9K5Gfoyhu0pD2DcHYy4BpIF5WajnxTWvhfMx2Cl3V/77rfDDoQEPTpGna+lTfe3zvOfapbz/viBRkThIK4XRGkzyiUTQJw0ka0yyJMjoREQeIiU8qXgIiLc8UsG7hkw1XrQs+MDrDXXTGOOi6UCxkK123lWCWmzsECmkaxbc3A/59l/Su+2S+lkpoqMj8861PGq6xuAVN5ruDlN02wBTPQGGNa0fEu+iJvFXEs82viHJdDmO1Fo5Q6BN4sFAJwH4FVwZ8UvJKcFvrLZlb3WJAAxeXldo+ItaysliQOOyDkV+xeho6XAEoLYc+97hkw2H14XxdyxwuGyvrqo90xIZkrdqyuuhFuGOGgrfKjseMkdZgPWgcZUdiYFRcrev7T2PDM1l16oakqnOuHlfcWi2z1oJx9wEKSizESt40slqxRtcb2W1GLmWwUrgIClXfY1MjV1XAc0c8wBPiwRnGT7vwDdfSqTjHMrh536lnX1rXt9cxMGa9aASYXMvGHmO5DQzk9v7oXgHh7NWLp9n3i+4Ma544t1BytbaLNgwjsdud4N1ZEIwGeavxbGzQ5/f7JZe6qfWIXIyOXpD5gpy++7Ag/qIv2kVSOpmmPBZpFCf50TTMRCGO0jwpgHMRxVkHN1vDpHgjfr90PyXmzNlzOEGmGu9gyY07UmRtgZfPc941hp4A6hfpX22NhdI7FqWspLHauflAT5LSpDia5XnI05AmcUjzKY+iDMI4gzimHbwzZgd3ytB5+lDmz8vsl42WtZZ221M9ByHbcmkst63pQx/RGk63hpLruyGIZtZg1l4+KhcteLb20Elc21YDfkO9wY9v0X8H/HMO+MWBAyUemAWvd47/5rdnLHAmQQnzwmM0TpyhAdsMDYapQ3/X1KFJ2H3+zOzpef5lo+fJv4BXhtDtNzcWOtFECQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=35bcd48a834e8b90bdfd78c6feaad3e5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:27:40</sys_created_on>
+        <sys_id>52eb9486834e8b90bdfd78c6feaad3c2</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>abfabf49-e1d8-48cc-9e16-19a7fc05851a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V32/TMBD+Vyo/R1W8pFnat4lReIANsYmXdbWc+NJac35gO91Klf+dc5yOUVYxISQEIm+++3z3fXcX382OSEFmJKEQTqY0ySMaRSdheJLGNEuijJ6IiAPEJCAVLwGRlmcKWH8IyIar1hkfGJ3iLTplHHRdKBayla7bSjDLzR0ChTSN4ttPA/5N7xxde2e+lkpoqMjs5jYgDdcY3IIms92By24bYIpnoDDGtSMyuvBEXiriu8tHRLksh7ZaC0coDAg8WKgEYL6CKwMBKXkluK31lsysbtGggYvLSm0fEWtZWQxIHPbByC8YPQ0drgCUloP3PR7ZUCxvzte1zOGysbKuvKUnNjhr1ZbVhRfhygwFb5XdlxktrcF40DjKjsTAqLha1/cf9wnnsurVDU5V51w9nri1WmatBeP6AQpKDMRK3jSyWrFG1xvZX0Yu5Xil8DAuVH2PSY1cVWOeO+JjrBAfz9F+3ps/cS2divcYBi93vXr2uXV5vY6BMfOiEWByLRt7huE2MJDrgv30CginRxtPs2+N7gfWPJncQsnV2i7aMIzEbvcKe2dBMDrOW421sWPv77oll7qp9R652E/0gswW5Pz1uwUJFj5ob0npySTlsUijOMlPJ2EmCnGa5kkBnIsoznq42RomxQvx3dL9SswNp+eA7WtBYROW3LiaIm0LvPTOObpG13h84qyf5X61NRbK0ZkoZSWN1W6UD8QkKU2K02mehzwNaRKHNJ/wKMogjDOIY9rD+6ns4U4Wjp0+1PjzMN2y0bLW0m491bdY+6Wx3LbGGz7gVDjFGkqu78zxtqHB1FXX/fj0/G/4v97wX1wnUGKJLIz8oAQvfln2AeYSlDDPPDX7fTIkYJshwbBT6O/aKTQJ++/PbBbP8y9bLE92/JEVc/sVOFBPKCIJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=52eb9486834e8b90bdfd78c6feaad3c2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 05:41:48</sys_created_on>
+        <sys_id>666154c6834a8b90bdfd78c6feaad3ff</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>d99368a1-74e3-4a6d-8a65-de93969aad5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUTW/bMAz9K4HOjiElaRbnNmwIdlkLZEMvXSvIFp0IkCVXktNkQf77KH9kXbcAxTBgaE4m+fj4SDG8OxIlyZLMGdCrjM2LKZtOJ5ROFjOWz6c5m8ipAJiRhBhRASKDyDXw1kjITugmOvecZZjFMi7A2VJzyh0UdgfugB+PDfiAaKl8rcXhtk9a94jR+owotkpLB4Ys7+4TUguHZQI4sjy+CIVDDVyLHDQSfY2SRtedpNe280vyhfZilZc+62QURBMC+wBGAtYrhfaQkEoYKYJ1B7IMrkGHAyFvjD6cEVtlAhKSiN179R3ZFzTiSsDWCuhiZ5P3E+vcxdaqAm7qoKzpPK2wPmh1U5nrrok4ayhFo8Mwa/Q0HvmgjpKjiF5R+WVrn9ZDwZUybXd9UNtC6LMlQnAqbwL4+B6goUIiXom6VmbDa2d3qk1GLVW60WikpbZPWNSrjUlFEYWnOCGRrtD/sXXfCqdiF5+RBpNPbff8sYl1uz56xbxrGgG+cKoO75FuB724UzLssQSaXXx4lv986HZ1/bMdroX3YDbgvjWUTuXxmE0WEhYgxhN6RcczsZDj7B2aMyEZy/IFUClSFaBKz6mn00Op1WYbBo4PuAIBJGdp0TgccUi7OAJrp6xT4dBBP6H3wYHHZ4xj4sbinC+ztGEk6RC//7fedjN/eQagwhEEGHVDSF69EQPBSoGW/g8rMtyBvgDf9QX6W8D+1S1gc9r+/s9F6HS+sYPw7DZfOA33PwBJLWdN5AYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=666154c6834a8b90bdfd78c6feaad3ff"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:26:24</sys_created_on>
+        <sys_id>be1d439183868f50bdfd78c6feaad3ee</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>ee2a3985-d22c-4d82-99f9-0448fbd106e5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8LPiWcnaRbnbVDytrZsozC6xsjSTaxVljxJTpuF/PddSU7arit0YzAKiyFIV/fjHN1zdbVLBE/myZRDVhT5lI3z8XiUZaPZJK+m4yof8TGFvEoGiaINoOeGyg4s7sMCDS21FtQazJcuy8Z8tytGMw4zoMNRdpINJ3TGh8Vb3E4oz/OimkHGaSocNOkxdL9frqRY1+73c8Q4TKC0EyvBqBNalW7bQsy1COfkFCTdLm1XfQXmnp4AXzZgLV33UeGftYRTR4dOqG3DwGjtKqnZTe+S4OdX8Fl3hkQcpKaWVACK8JiW8A6I00S3YAI0KokBarWyKbmQuALCamA3xNWAJ0xvwGzR3ftaIlSwt9o4KtOI6k0byy6to66zEc0FKC7Ueom5I3i+otIC9okL2yKUy//tehXtYrWQ3IBK5lfXA+yWwbFzYJL57qcjf2elpBVI7OonaLDJDkhs8+DFU31IsBAguf3FmPsyuHd9gXLTF9CGe1T5IIE7h2wACwYOg6ShChuhzTaZO9OhwbM8V3J79KiFcpg08b53VnzHCvk0Cz/vvQJkySB6HLdlr+RoZrUWDM7DxUeLo5XsY5iWXaPOIhU/A7CinXSHGUBLZzEftB64hxJxrj7W+vbDod5CqECxx4xSovK4o84ZUXUO7wg7AxIazFM2tG2xrWVr9EaEYITSpGuJG5S+vsWaVqxVSpnHnXq9pgu0nwbzJTXCk3iPaTB4H8iX3zpfN9LoAZeBcyBchoahq2VGtO4dJt5AD3M/ODzvOWQnzwoBJvd9f5Dz/om/K/MCo/KipDhWK1lm5fEtKB8O8tPn5uLgR84e+/2hzj08chbhvZTao+BnqB5k/tDWSzz7WxKf/SNx94hembqf0/T1D+NlhAC0CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=be1d439183868f50bdfd78c6feaad3ee"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:15:53</sys_created_on>
+        <sys_id>c9bac39183468f50bdfd78c6feaad380</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>148e026f-ab91-48c0-80e1-9bf4b16ad6cf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UX2vbMBTFv0rQczBWnIYmb2MhsIe10I2+dEXI0nUikCVPltNkId99V7acpH8JpWMMljddX517ztWP3O2IkmRGxiBTOqUTkdEsG6Xp6HJM80mW05HMOAAlQ2J4CdjpQFgn8bzmugmF3e6zA+5BMpqIxjkwPim0Wq78fo9tUtWV5tvb2I0VsVJaYhuZ3d0PScUdCntwZLZ78slvK2Ca56Dx4tyKpkTtwZc5apxrur9907t+miLMwLOM6kyFIn4Kfmg6JLDxYCTguILrGoak5EZyb92WzLxrsIDh5bXR20PHShnfJS35pla/UH+chr4CMJqIWzgcWdxQvxyrBFxXXlnTVTzPdb85q5vSXHURwm6h4I32J7ttatSDKlgOJjqHxbeVfbjp5y2UadNFt9oKrg8n7r1TeeOhDs8BGtqllLyqlFmyytm1ai+jlTJZajzgW9sHnFmrpUm4CL4TXBBPFlift+Vb7lQI8RVl8PK+Dc9+NmFuFyMaZm3mNjBrHwpba+FU5T+h8Bqizf0wUpuO3gQAju/dwlqfUFt77pv6R5OmmZSA6wf5HNaXm97H73coUdrDoBMfnp2gF1go0LJ+IVJE2McBbB0HHCj+MIzpJG1//2H+AzDnF2+hIKbHlz/RPAK9YXSKt+iUcXC20Cxl3b/wc6wXff2dJIfxg6tu/LnWH11+JUoP8mktQnzxYQxf/iV6o6N/DN/XoL3/DZMNX4o5CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c9bac39183468f50bdfd78c6feaad380"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:33:08</sys_created_on>
+        <sys_id>e22d140e834e8b90bdfd78c6feaad311</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>b6ddb5ad-c5f8-4be7-a780-87a1909434d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WUU/bMBD+K5Wfoyhu0pD2DcHYHjaYBtoLpZYTX1oLJw62U+iq/vedk5SxDjQ0TZomwZvvPt993/kj1+stkYLMSEohmkxpWsQ0jsdRNM4SmqdxTsci5gAJCUjNK0Ck47kC1h0Csuaq9cEHRqd4i04ZB6NLxSK2NLqtBXPc3iJQSNsovvk64N93ydFVnyxWUgkDNZld3wSk4QaLOzBktj1IuU0DTPEcFNa48kRG5z2R14r46fILonyXw5g2whOKAgIPDmoB2K/kykJAKl4L7rTZkJkzLQYMcHFRq80jYiVrhwWJxz5Y+Q2rZ5HHlYDSCuhzj0c2DKsPFystC7honNR1H+mIDUmt2qo+70X4MUPJW+X2Y8ZIa7EeNJ6yJzEwKi9X+v7LvuGZrDt1Q1LpgqvHE3fOyLx1YP17gIIKC7GKN42sl6wxei27y8ilCpcKD2Gp9D02tXJZh7zwxEOcEA/PMH7ahb9yI72KT1gGL+869eyu9X17HQNj1otGgC2MbNwxllvDQG4X7N0rIJq++PA0//HQnWHtE+eWSi5Xbt5GUSy22xN8OweC0bBoDc7GhX1+t1twaRpt9sj53tFzMpuT03cf5ySY90W7SEbHk4wnIouTtDiaRLkoxVFWpCVwLuIk7+B2Y5kUr8TvFv5fiXlz9hwuATlKtxmdrKC4XXDrB4vcHfDqAHGFoScA/ayIy411UI2ORSVraZ3xnj5QlWY0LY+mRRHxLKJpEtFiwuM4hyjJIUloB+/s2cG9PvSfORT7+zK7RWOk9tx7qh/wERbWcdfaPvAZ7YH+WxiouLm1B3plbRvojDcycNdKA2KUQ6kNjHLNjb+JCdtWYMNfP05vlnizxB+uJKhwdg5GvZWCV3+d9gXOJChhn/lc7XfS0ICthwbDXqJ/ay/RNOr+/s126nn+Z8vpye+EF9bUzXcX1EnbZgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e22d140e834e8b90bdfd78c6feaad311"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:10:16</sys_created_on>
+        <sys_id>efe7944e83ca8b90bdfd78c6feaad3c9</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>0f85edf0-9f00-423b-95fe-fdb877523540</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4HORmDVjuvkVrTrdtjaYS16aRqBtuhEqPwxSU6bBfnvkyy767IGK4YBw7Dlpscn6j2SMW+3RHAyIwnFcDKlSR7RKDoKw6M0plkSZfSIR4AYk4BUUKJlGsgksu4QkDXI1oGPjE7tLTplgKouJAvZUtVtxZkBfW+JXOhGwuam57/tgqNrH8xXQnKFFZnd3gWkAWWTG1Rktt0LmU2DTEKG0ua4dkJGF17Ia018d/mAKffKPlYr7gSFAcFHgxVH+14BUmNASqg4mFptyMyo1gIKgV9WcvPEWInK2ITEcR+1+GKzp6HjFWit5ehjT0fWF8vD+aoWOV42RtSVRzphfbCWbVldeBOuzFhAK81QZou02ubDxkl2InpFxdWqfvg0PHguqs5dH5R1DvLpBMYokbUGtesHSixtIlZC04hqyRpVr0V32Wopx0tpD+NC1g/2US2W1RhyJ3xsKwTjc4ufdfANKOFcfLBp7OVd5559bt273kevmHnTlqBzJRpzYtOtsRe3C4bp5RhODzaeZt8a3Q2sfja5hRTLlZm3YRjx7fbU9s4gZ3Sct8rWxox9fLdbgFBNrQbmfJjoOZnNydmb93MSzH3SDknp0SSFmKdRnOTHkzDjBT9O86RAAB7FWUfXG80EfyV/t2iUqJUwGy/hndW10AZMqz3w0VbMtmTh/nHMzbCHT4TKFRRmdCoRKkcA7VpgXRqE0pOG2OjaQs8I9Yt2rzbaYDk64aWohDbKTf+e/ySlSXE8zfMQ0pAmcUjzCURRhmGcYRzTjt4Nckd3lbCTqvbL8vM0u4XCEtS9PtxCC+i62u1+/Az9b/6/1PxfXDNYWu8GR35ogld/cYYE5wIl1y98goY90z/A1v0D/a6hv2vX0CTsfn9m43idf9nCebb7D6yeu68CiUcUOgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=efe7944e83ca8b90bdfd78c6feaad3c9"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e65acb1183468f50bdfd78c6feaad308^sys_idNOT IN04fc471183868f50bdfd78c6feaad317"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ccfc471183868f50bdfd78c6feaad315</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:25:40</sys_created_on>
+        <sys_id>04fc471183868f50bdfd78c6feaad317</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 14:31:01</sys_updated_on>
+        <ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhr/mxbkVGAr00BXoil6GwqAlOhEqS5okJ/UM//dRsZMNPe5k85F8fE/kxMwQ7BD8i7nzXh402/982zCpI0b/E9PQI9szGbD3bMNOoIYYT1NZZNWuzaotr8p6WwqO27bdZdu8hpR/rbLyS9Ulz8iNE36eqVVIbxWMr//PwI9SCYerSAuOtAV0bD99SoXRYqOgRUWDVgbql4LCrBZdnaU1L/KqyNM035VZWxVtlosCUFRUd+18WE1/eoPITqG78dInqsjTDcOPgFogDepAedywHrSAYNzI9sENBDgE8aTVeKs4Sh2IjsXaDy9/E3eWprGwQ3LEcUnewmZ9yAXmRyM5PtkgjV6QAK1ae7hRQ6+/L/LjCrCDQYXrCggZPPGhjZqjilVS9+Nozs/XgfdSX/ytSWU4qFsEITjZDgF9XAMq7Imo6cFaqQ+NdeYkL82kpU8OioKkU+ZMQ+O5JcCj8ISeCJJ7wr9d4FdwMrp4JBpqni/um19DnLv4WBU3i2kq8NxJG+6I7oSruPkt3uvC5JfDEMilp4EvEXu4XnlMjLRkyf+Fzsa9R6l/sfkPZwUvOi8DAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e65acb1183468f50bdfd78c6feaad308</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:50</sys_created_on>
+        <sys_id>a97ac39183468f50bdfd78c6feaad300</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:14:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e65acb1183468f50bdfd78c6feaad308</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:14:50</sys_created_on>
+        <sys_id>a97ac39183468f50bdfd78c6feaad358</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:14:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e65acb1183468f50bdfd78c6feaad308"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates passenger recovery when a flight is disrupted.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>flight_disruption_recovery_flow</internal_name>
+        <label_cache>[{"name":"Created_1.current.reason","label":"Trigger - Record Created➛Flight Disruption Record➛Reason","reference":"","reference_display":"Reason","type":"string","base_type":"string","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"reason","usedInstances":{"0f85edf0-9f00-423b-95fe-fdb877523540":["remarks"],"abfabf49-e1d8-48cc-9e16-19a7fc05851a":["remarks"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Flight Disruption Record","reference":"x_1920019_aerofl_0_flight_disruption","reference_display":"Flight Disruption","type":"reference","base_type":"reference","usedInstances":{"0f85edf0-9f00-423b-95fe-fdb877523540":["flight"]},"attributes":{}},{"name":"928de8ea-2050-4a8d-97ea-4ad119b8e0da.item.flight","label":"3➛Booking Record➛Flight","reference":"x_1920019_aerofl_0_flight","reference_display":"Flight","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_booking","column_name":"flight","choices":[{"order":0.0}],"usedInstances":{"ee2a3985-d22c-4d82-99f9-0448fbd106e5":["flight"]}},{"name":"43168b16-c649-4dce-bb81-29a0c761456f.Records","label":"2 - Look Up Records➛Booking Records","reference":"x_1920019_aerofl_0_booking","reference_display":"Booking","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"928de8ea-2050-4a8d-97ea-4ad119b8e0da.item.passenger","label":"3➛Booking Record➛Passenger","reference":"x_1920019_aerofl_0_passenger","reference_display":"Passenger","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_booking","column_name":"passenger","usedInstances":{"ee2a3985-d22c-4d82-99f9-0448fbd106e5":["passenger"],"d99368a1-74e3-4a6d-8a65-de93969aad5b":["passenger"]}},{"name":"Created_1.current.flight","label":"Trigger - Record Created➛Flight Disruption Record➛Flight","reference":"x_1920019_aerofl_0_flight","reference_display":"Flight","type":"reference","base_type":"reference","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"flight","usedInstances":{"148e026f-ab91-48c0-80e1-9bf4b16ad6cf":["record"],"43168b16-c649-4dce-bb81-29a0c761456f":[null],"d99368a1-74e3-4a6d-8a65-de93969aad5b":["flight"],"0f85edf0-9f00-423b-95fe-fdb877523540":["flight"],"abfabf49-e1d8-48cc-9e16-19a7fc05851a":["flight"],"67f7e2cc-a54f-4da4-9d06-97da103be5b9":["flight"],"b6ddb5ad-c5f8-4be7-a780-87a1909434d6":["flight"],"247546c8-422a-4d63-aefe-afffadae4457":["flight"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Flight Disruption Table","reference":"x_1920019_aerofl_0_flight_disruption","reference_display":"Flight Disruption","type":"table_name","base_type":"table_name","usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.notes","label":"Trigger - Record Created➛Flight Disruption Record➛Notes","reference":"","reference_display":"Notes","type":"html","base_type":"html","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"notes","usedInstances":{"d99368a1-74e3-4a6d-8a65-de93969aad5b":["resolution_notes"]}},{"name":"Created_1.current.status","label":"Trigger - Record Created➛Flight Disruption Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1920019_aerofl_0_flight_disruption","column_name":"status","choices":[{"label":"-- None --","sequence":-1.0,"image":"","selected":false,"used":false,"rawLabel":"-- None --","reference":false,"missing":false,"value":""},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":-1.0,"label":"Closed","image":"","selected":false,"used":false,"rawLabel":"Closed","reference":false,"missing":false,"value":"Closed"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Investigating"}},"sequence":-1.0,"label":"Investigating","image":"","selected":false,"used":false,"rawLabel":"Investigating","reference":false,"missing":false,"value":"Investigating"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":-1.0,"label":"Open","image":"","selected":false,"used":false,"rawLabel":"Open","reference":false,"missing":false,"value":"Open"},{"parameters":{"name":"x_1920019_aerofl_0_flight_disruption","dependent_values":[""],"dependent_values_map":{"":"Resolved"}},"sequence":-1.0,"label":"Resolved","image":"","selected":false,"used":false,"rawLabel":"Resolved","reference":false,"missing":false,"value":"Resolved"}],"usedInstances":{"d99368a1-74e3-4a6d-8a65-de93969aad5b":["request_status"]}}]</label_cache>
+        <master>true</master>
+        <name>Flight Disruption Recovery Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Flight Disruption Recovery Flow">e65acb1183468f50bdfd78c6feaad308</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e863df9983c68f50bdfd78c6feaad339</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:58</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e863df9983c68f50bdfd78c6feaad339^sys_idNOT INac63df9983c68f50bdfd78c6feaad33b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e863df9983c68f50bdfd78c6feaad339</id>
+        <name>Flight Disruption Recovery Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_id>ac63df9983c68f50bdfd78c6feaad33b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:49</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=ac63df9983c68f50bdfd78c6feaad33b"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e863df9983c68f50bdfd78c6feaad339^sys_idNOT IN2463df9983c68f50bdfd78c6feaad33e,e463df9983c68f50bdfd78c6feaad362"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</model>
+        <model_id>e863df9983c68f50bdfd78c6feaad339</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e863df9983c68f50bdfd78c6feaad339</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_id>2463df9983c68f50bdfd78c6feaad33e</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2463df9983c68f50bdfd78c6feaad33e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</model>
+        <model_id>e863df9983c68f50bdfd78c6feaad339</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e863df9983c68f50bdfd78c6feaad339</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_id>e463df9983c68f50bdfd78c6feaad362</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e463df9983c68f50bdfd78c6feaad362"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e863df9983c68f50bdfd78c6feaad339^sys_idNOT INf863df9983c68f50bdfd78c6feaad38d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:50</sys_created_on>
+        <sys_id>f863df9983c68f50bdfd78c6feaad38d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 12:00:10</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFdLHjKG/bOEEDbDeA420f0kCgJNImSpNeiVLiLvLvHepiy7o4diRvnadAJE2eOTxzZpjHHzpDHmb6lT5DHsP6QKdc4pAjNluvMAxLNexytFRzS8QDJEW41q9kGOOBTkKxnOHliiEJiwliEQyKMMChfmUO9ASxGD+so7sAdoLfp9vke+r5NHy/uKZjGYbpuAiHgjDXcAmj84V0AxqF8UpSwWE5fMBB6z/zX92mS7RJeYm/oCwIMdevHp8G+gqFcKBUYH5UpqhC5BMfORY2fNu0LQBgXQ5N78L2TCuwETYM2LDKTiUC2UDSNnz8IjEPcLBhpsZfiFFwz9l6s2IB9GdcLdFLRP+F3S8NtY5gwO7jbG7z6eacZMP+QlAf32dkpCMZzmxSsHjJv2b4FZuYoJjJgk0YiSPYD68UZAUiR0QeFuJ5Whx4S3kaXT7JhI/Y5gtJGVIvljhShBPKgHo34yYScZiin95c308n7l+fZ9e/30zd6c3DbHp3PbuZ6K9pXO73WO2YIcyxuFk4rxsJ3FLM1AXyeOkBmoEe+SFdyc++pEmhw9fBVtvXggc0l0hF334xFe3qu4h+n8ANo1XifunEQuaRRDKO/o4Nww7uIbS6pI9W8MUFQgFGLQr2SEnBZQ4aQMoGOspx7tNyPnKImIeG8T/JOTes96r5GXEZuVK4KAjcEkuQ/LCxClEEmE2258E4nc8hAShfxTJ6U95ZbHWNv63uMOawhbu5obrGUyI3jH6hEeB7hAx9wN/j7Bo+gV2Rgrw8IvIlP2Aac01wzY9DYE1qcPFacZiWwlZiIXdLNM+ph40Z9mVJLeRbVP76g0YR5fNSMG1Y0gV1MGxdRlTYcRcMT32mf/1Kkko8XTPfNAnxMLGMscp707A9YhpjY4RIYBuGb5Uyvw6mFaWsCOYkDnBc/kepVNkBt1+lOAdvlHPlICknu3lQkKAkktvMdT/QzJ6gWQpaxS7to/xyI8tseLKrzn2h9dw1oCBB8IugiPGQruAAfyRMPIMTd/dGIkI8D0XMg6opqSM0Cn93VpzGFT3k/7MfxXaF9kt+qb+em0NuL6WQNeLrHrzRJqbn4CE2wBJtcENv5DiejyxCxhdjbJkVb9zCaMT2ITzxjWtPmnTT5o+NQk6a9H+EM3YAWHPJowF298dcmI3umM19DB98XmDuAtTQZcrpanY4ZzTAxVy/2V47Otnmd9eMJ5eOPzLHY38MbyDIeDLEHjKH1gg54wv7clTJ+BqUfTBlAzM/5WUUraMUSIsbfMumzuvRf0rZRlhKVY461/D05yg7r1Q+1Q1pqb+IUFPsanfbhdoDhmKYPpVPVdOFXNSqOSD5DcZ3kKjO8KvgnxrQnfAhxuGlcAhxLcjOrfeoKCrZvYTOrzM8vBw5xG72I+I0+dEWTDvMs+9FDpRC0iqqpqbk0MRMGvO7tYt4R25VZFJuL/b0P32RYvZOinU6UuzOPVeRi61P0veA/UD1Lm1Ceit6gmNXkEbbpkTL/1mJA81ba3KBgVsGXTacrCkYJ6wrWfdcq3owrOXNz8kKmrqTKikTocGEFv4UWk5T1Sq66fdtjYMxGo3slk7bqb6tmwC9gffsa9zREkmaFLe30B23b3XPxlJXSqhdRRxYxHqNurmSdYu6sZa9FXX3KrXvPwMNKM60/jz9B5YIPz0KIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e863df9983c68f50bdfd78c6feaad339^sys_idNOT IN16c0e48a838e8b90bdfd78c6feaad3d3,1ac0e48a838e8b90bdfd78c6feaad3d4,3f4b9806834e8b90bdfd78c6feaad3ee,92c0e48a838e8b90bdfd78c6feaad3d5,9ec0e48a838e8b90bdfd78c6feaad3d3,b063df9983c68f50bdfd78c6feaad38b,b863df9983c68f50bdfd78c6feaad389,be44d882838a8b90bdfd78c6feaad3fe,f463df9983c68f50bdfd78c6feaad387"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:57</sys_created_on>
+        <sys_id>16c0e48a838e8b90bdfd78c6feaad3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:57</sys_updated_on>
+        <ui_id>abfabf49-e1d8-48cc-9e16-19a7fc05851a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WTW/bMAz9K4HORmDFjuvkVrTLdujaYS16aRpDtuhEqPwxSW6bBf7voywnDbIG7YBdOiw3kY/04yMl5m5DBCdTElHwxxMaZQENgpHvj+KQplGQ0hEPGEBIPFKyAhBpWCoh6Q4eeWSyscbnhE4wik4SBqrKZeInS1U1JU8M0w8I5ELXkq1ve/znzjm4cc5sJSRXUJLp3b1HaqYwuQFFppsD13upSpaCROiN5XqEulnXr9ou9mMHl85RKW75+B6BZwMlBySSM6nBIwUrOTOVWpOpUQ0aFDB+Vcr1DrESpcGExGKftfiJn419i8sBK8vA+XbHpNfKmfNzZtg1Zs5Mo3potqpEBtppwiFnjTRn+zYHuKqNqEoX0pXZR1eyKcpLJwnZJdi2Bi2NRhJQ2zot876M/HpVPX3fspyJspOkd8oqY3J3YsYokTbG8tkQkFBgoqRgdS3KZVKr6lF0wcilGC4lHoa5rJ7wo1osyyHLLPEhysqGM7Sfd+ZbpoSt4iumweDWI3qtzyTT+qUWFDH50VgmrrK+hsTJYEMyJWpzih94hJ5u623vAAd/cnSwaPoySN3Y6735z6VYrsy88f2AbzZnOAIGeEKHWaNQLTN0/rZdMKHqSm2R8+29mJPpnJx/upgTb+6SdpaYjsYxC3kchFF2MvZTnvOTOItyYIwHYdrBUYVE8Hfi24W9kIkddMcBG9qAxLYsUEhUGWkbYIVzztA1uMHjnrN6lfv1WhsoBqe8EKXQRtkbcVBMFNMoP5lkmc9in0ahT7MxC4IU/DCFMKQdvJvTDm7LwkFUhzW+naZd1EpUSpi1o/oFtV9ow0yjneEbToWtWEHB1IM+3jY06Kps298fsP8N/9cb/odL6e23Y7uUZgIk1688JtuNBAWqbCBxj8vBVuqdg9ve2W8m+rc2E4387veB9pMr7sOvp71/IkcW1f0vo+wXnq4JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=16c0e48a838e8b90bdfd78c6feaad3d3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:57</sys_created_on>
+        <sys_id>1ac0e48a838e8b90bdfd78c6feaad3d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:57</sys_updated_on>
+        <ui_id>b6ddb5ad-c5f8-4be7-a780-87a1909434d6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WTW/aQBD9K2jPFrKxcYBbRJr2kCZViXIJwRp7x7DK+iO76yQU8d876zUE0URJpV4qhdvOvBm/N37r4XbDBGcTFgfoD8dBnIVBGA58fzCKgjQO02DAQ0CMmMdKKJCQBlKJSXvw2CPIxgafk2BMVcE4AVRVLhM/WaqqKXliQN8TkAtdS1jfdPivbbJ37ZLZSkiusGST2zuP1aCouUHFJpuj1EepSkhREvTacn2DulnXr8YuDmt7ly5RKW75+B7DZ4MlRyKSg9TosQJKDqZSazYxqqGAQuBXpVzvEStRGmrILPZZi1/02JFvcTmSsgxdbn9Mulm5cH4GBmbUOTON6qDZqhIZajcTjjk00kwPYw5wVRtRla6kldlVV7Ipyks3ErZvsHs1FGk0kcDa6rTMOxn5bFU9/dyxPBdlO5IuKasM5P4ExiiRNsby2TCUWFCjpIC6FuUyqVX1KNpi4lL0l5IO/VxWT/RQLZZlHzJLvE9jhf45xc/a8A0oYVV8pzZUvPWYXuupBK1ftNAQk4fGMnHKOg2JG4MtyZSozSk94BE7ultvdwc4+uM3jRWkL0Zqba8P/J9LsVyZeeP7Id9spmQBgzwJ+lmjaFqm7/Lb7QKEqiu1Q85392LOJnN29uVizry5a9pGRsFgOIKIj8Iozk6GfspzfjLK4hwBeBilLZymkAj+Qfx2YS9kYo3uOMyQOAqz7k1XmN0vaJo0auJuEIojxDWFDgDVqyJma22w6J3yQpRCG2WvxpGqeBTE+ck4y3wY+UEc+UE2hDBM0Y9SjKKghbeGbeFWHzlSHYt9v812UStRWe6O6jd6CQttwDTaBX6QPciRC4UFqHt9pFeUusbWij2FD41QyHsp5pXCXlqBspWU0E2Buv/nJ+7TEp+W+MvF9v73Z7fYzgVKrl/5IO22GhY0foOJ+0AdbbYu2bvpkt12C/7Vdgtiv/39RzvOifvvV9zBv5k3lt3db+Rc0cnyCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1ac0e48a838e8b90bdfd78c6feaad3d4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:25:02</sys_created_on>
+        <sys_id>3f4b9806834e8b90bdfd78c6feaad3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:25:02</sys_updated_on>
+        <ui_id>0f85edf0-9f00-423b-95fe-fdb877523540</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WTW/bMAz9K4HORmDHjpvkVqTrdujaYS16aRqDtuhEqPwxSW6bBfnvoywnDbIG7YBdii03kY/04yMl5m7NBGcTFgfoD8dBnIVBGA58fzCKgjQO02DAQ0CMmMdKKJCQBlKJSXvw2CPIxhqfk2BMUcE4AVRVLhM/WaiqKXliQD8QkAtdS1jddvjPrbN345zZUkiusGSTu3uP1aAouUHFJusD13upSkhREvTGcj1C3azqV20X+7G9S+eoFLd8fI/hs8GSIxHJQWr0WAElB1OpFZsY1ZBBIfCrUq52iKUoDSVkFvusxU/67Mi3uBypsgydb3dMOq2cOT8DA9eUOTON6qDZshIZaqcJxxwaaab7Nge4qo2oShfSltlFV7IpyksnCdsl2LaGLI0mEljbOi3zroz8elk9fd+yPBdlK0nnlFUGcncCY5RIG2P5rBlKLChRUkBdi3KR1Kp6FG0wcSn6C0mHfi6rJ/qoFouyD5kl3idZoX9O9rPWfAtK2Cq+UhoK3nhMr/RUgtYvtZCIyY/GMnGVdTUkTgYbkilRm1P6wCN2dDfe9g5w9MdHBytIXwapHXu9N/+5FIulmTW+H/L1ekojYJAnQT9rFKll+s6/2cxBqLpSW+Rsey9mbDJjZ58uZsybuaStZRQMhiOI+CiM4uxk6Kc85yejLM4RgIdR2sJJhUTwd+I381qJSgmzchS+EK+5NmAa7QzfSDFq0tze28TeB2c+FSpTkJveVCKUFkC6U1OoSoNQONDW17sh0x6gerXc65U2WPROeSFKoY2yl+ig/ngUxPnJOMt8GPlBHPlBNoQwTNGPUoyioIW3o93CrRI0u+pQlrfTbOYKC1AP+ngLyaCrcrP5/TH73/x/qfl/uKzeflO2y+pcoOT6lUdmu6mwIPkMJu7ROdhWnbN32zm7jRX8rY0VxH77+0B7yxX34dfW3j+UIwvs/hejbhfOxgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3f4b9806834e8b90bdfd78c6feaad3ee"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:57</sys_created_on>
+        <sys_id>92c0e48a838e8b90bdfd78c6feaad3d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:57</sys_updated_on>
+        <ui_id>247546c8-422a-4d63-aefe-afffadae4457</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WTU/jMBD9K5HPUZSQNKS9IVh2V+JjtSAulEaTeNJaOB9rOyzdqv99J3FaqgKClfaCRG+eeR6/9zL29HbFBGcTFgfoj8ZBnIdBGB74/kESBVkcZsEBDwExYi6roERCGsgkpv3CZQ8g2y74mAZj2hWMU0BVFzL107mq24qnBvQ9AbnQjYTlzYD/2ieda5vMF0JyhRWb3N65rAFFxQ0qNlntpd5LVUKGkqDXHddXqJtl82LsbHevc2ETteIdH99l+Giw4khECpAaXVZCxcHUaskmRrUUUAj8spLLLWIhKkMFWYd91OIPHZv4Ha5AUpajzW2X6eCVDRcnYOCKKuemVQM0X9QiR2094VhAK83xbswCLhsj6spu6WUOu2vZltWFtYRtC2w+DUVaTSSw6XR2zAcZxdWi/v1zw/JUVL0lQ1LWOcjtCoxRImtNx2fFUGJJhdISmkZU87RR9YPoNxOX0ptLWniFrH/ToVrMKw/yjrhHtoJ3SvGTPnwDSnQqzqkMbV67TC/1sQStn7SQiemvtmNilQ0aUmtDtyVXojFHdMADDnTX7uYOcPTHrzZWkD01Ut/2eqf/CynmCzNtfT/kq9UxtYBBngZe3ipyy3g2v17PQKimVhvkdHMvpmwyZSdfzqbMndqifSQJDkYJRDwJozg/HPkZL/hhkscFAvAwyno4uZAK/k78etZdyLRrdMvhHKg7sQL6pM73SjfYez8jV8ly0mAQyufIa4ruYOoX9VwttcHSOeKlqIQ2qrslewLjJIiLw3Ge+5D4QRz5QT6CMMzQjzKMoqCH973bwzup1JxqX/fbZdazRolaCbO0VL/R95hpA6bVNvCDOoWac6awBHW/DaqiVqVT7kgXW5McKOiVckiyavur5j1/6D4b47MxbGP845B7+y3aDLlTgZLrFx6nzYTDkpw3mNrHam/KDUnnZkgOky74X5MuiP3+94HmnRX34cfdzj+bVwbf3V9xuEzb/gkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=92c0e48a838e8b90bdfd78c6feaad3d5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 06:48:57</sys_created_on>
+        <sys_id>9ec0e48a838e8b90bdfd78c6feaad3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:57</sys_updated_on>
+        <ui_id>67f7e2cc-a54f-4da4-9d06-97da103be5b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Wy27bMBD8FYNnQ5AiWZF9C5ymlzyKJsiljoWVuLKJUI+SVBLX8L93KcqO6yZICvQStD6Zu8PVzGrI1bc1E5xNWBygPxoHcR4GYXjk+0dJFGRxmAVHPATEiA1ZBSUS0kAmMe0WQ/YAsrXBpzQY065gnAKqupCpny5U3VY8NaDvCciFbiSsbnv85y45uHHJfCkkV1ixybe7IWtAUXGDik3WB6n3UpWQoSTojeX6CnWzal6Mne/vHVy6RK245eMPGT4ZrDgSkQKkxiEroeJgarViE6NaCigEflXJ1Q6xFJWhgsxin7T4QY9NfIsrkJTl6HK7Zdr3yoWLUzBwTZVz06oemi9rkaN2PeFYQCvNdD/mAFeNEXXltnQy+921bMvq0rWE7QpsXw1FWk0ksLE6LfNeRnG9rB+/blmeiaprSZ+UdQ5ytwJjlMhaY/msGUosqVBaQtOIapE2qn4Q3WbiUnoLSQuvkPUjPVSLReVBbol71Fbwzih+2oVvQQmr4oLK0ObNkOmVnkrQ+lkLNTH93lomTlmvIXVtsFtyJRpzQg94wJ7uZrg9Axz98avGCrJnI3W213v+L6RYLM2s9f2Qr9dTsoBBngZe3irqlvFcfrOZg1BNrbbI2fZczNhkxk4/nc/YcOaKdpEkOBolEPEkjOL8eORnvODHSR4XCMDDKOvg1IVU8HfiN3N7IFNrdMdhSkwVvZU59ZGaTKwNQvlrbnBDoT1A/SL965U2WA5OeCkqoY2yh+JAT5wEcXE8znMfEj+IIz/IRxCGGfpRhlEUdPDOqh3cKiMvqkOZb5fZzBslaiXMylG9QC7acq4NmFa70BeyhtWtsAR13wfJ3gr1cpBvlfMWB6YekJNA2QNI/0iv9/uN9t8B/5wD/nBsvX27bMfWmUDJ9QvXzXZmYUk9N5i66+dgbvXJwW2f7GdX8LdmVxD73e8DTTAn7sMPsL1vlVdG2d1P3EPBy9AJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9ec0e48a838e8b90bdfd78c6feaad3d3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:50</sys_created_on>
+        <sys_id>b063df9983c68f50bdfd78c6feaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:50</sys_updated_on>
+        <ui_id>ee2a3985-d22c-4d82-99f9-0448fbd106e5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K1aeIUuAMuBtasVT11ZrVWnqSuTYN8SrY2e2Q8sQ/303dqCsH9oq7aXSQELx/fI5994TbjaR4NEsGnNIptN0zIbpcDhIksFklObjYZ4O+JBCmke9SNEKMHJFZQMWz/4BDTW1FtQSzLcmSYZ8s5kOJhwmQPuD5Cjpj+iE96cf8TiiPE2n+QQSTmPhoIr3qdvtopBiWbq31wh5WEBpJwrBqBNaZW5dQ6g1935yApKuF7bJvwNzzz3AFxVYS5ddlv9lNeHU0b4Tal0xMFq7XGp214VE+G2f4KtuDAk4SEktyQEU4aEs4Q0Qp4muwXhoVBID1GplY3Ih8QkIK4HdEVcCephegVljeBtriVDeXmvjqIwDqg91uHZhHXWNDWguQHGhlgusHcDzgkoLOCcubI1Qrv+P612Mi5VCcgMqmt3c9nBaBmXnwESzzRPX3+pW0hwkhs4FSG5fEHLbfDzjdHBPHGRB2MF+2iVfdU5y3Tm14S2otBfBg0MygGg8hV5UUYVz0GYdzZxp0NCSPFdyvY8ohXJYNGpjH6z4iden48R/2ugCkCSDELE/Zt0iB3NxgqO+xPrMNaYLZaUWDCn59nAoaCPd8aEtBJz7YYUUR3O5y9ayqdRZaE60L7DTDVoaiyCgbtm2+AO54rLU9192IOdC+b50RHH9qNyfqHNG5I1r4WwikFBhnayidY2rkNVGr4RPRihVvJR4QLnoe7zTiqWKKWtxx+2Ox3O0n3jzNTWiJfEZy2DythfZtT2WKNVHKtjD7EfTIgnEOgqZ74JvQeaXok1mRtTuE161gg74trf7k0ghOXp12WD0uFsHNR//KB6ydIpZ6TSjKM5CZkm2f6Nkh6+D5y+ti10cOfs97o1q+TOBnVqu/GK8TGgnmKe208NcchYcnVCSfyWUyXuSSEfj3WvkNWXc/gKEoAHaQAkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b063df9983c68f50bdfd78c6feaad38b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:50</sys_created_on>
+        <sys_id>b863df9983c68f50bdfd78c6feaad389</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:50</sys_updated_on>
+        <ui_id>43168b16-c649-4dce-bb81-29a0c761456f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VW227bMAz9lcDPRiA3adrmbUtRYEAvQFv0pSsE2ZYToYrlSXIuDfLvoyRfssTNks0FOuzJMEmJh+Q5kp5XHou9oYeSPkIkOD0/Q6jXQ2gw6EUkCMPeIApReHrh+V5KphQilZAa62VGwTQjPK9sREVgipnKOFk+FR7S0aLzBvZowngsaeoNn198LyMSdtNUesPVlutQOJyElEPoA+TuPDo8DRDtZwg5BIvK/+ti6ag0ChkbKD3fowtN05gChoRwRX1vStKYaCGXlUVSEt+lvDZMWKphN88ELxR7g3y9ExOXUKgqos5X/eKiRc6cXBJNHrTMI53LItSBVdCPVVVm1ciGnhfw0dqv499MPNmOj+nmgmAN/Y5pQnKuR3+WMzg254nJ6Qq8yzQTMHWvZ+ZCQl6WL3g+TW/dLL0K4VMD2Zzn8h3O5QqaTTMzUDOhYlzJw0TM78tpXLHU4iqcXESEV39Ea8nCXJu+rLwkxgmjPMYs5Sw1mWBshj6U0ylkwFOSZSwd40yKGbO7Qi3T7pjDTzfhYm56wcZpl0Sm8i4Qi3SvwH5pzU9EMtOFG9gGFvsm4QSWFvmwiiTLNJ6zeEx1nb2MioWeE/7a5C8Yh8tB2fK8te+ppRpxolTdbKAp/pGbHrjWF93DdlB2iUXxBSqY0aJRhgNWttHZXtmebknUDXqDL7vnx9EnxwEQyi7cGUZ2wuV7qIqjw83cRvx6fFwZR+fWOUp6t3aEnKN2jpAmie9K8CgF7krLUO0vlPWBAmpS7PHEd735Dfv7ey+tQVDzDIaMJVXQUrXB/gAhtKuAwHfm42RwAJZSBjdk0bmvwDQiLJQAJKVj29hNGXyrrIUG+q1poP95NVAOq/EGKmfW8gX0MTJp/xo43/96QzXNIpHGzGDc1EHC2Xiiv+ewOF6tRkAUTWMcdKNcQsd01/nX612tHLHyODkdUFEpp9FmSU1lli/Sbdt10wblM6tFSaHPK6p/5GL5oPtjP8n6Yc0nt12tmAUOLk4QCi4woVIkHCMcCvEKFe9q5GvlaFMCFl0pgccC3hbagvj2t+k9ZZdtvafQ//me+pw3BQBiHBiC3QiVyKVt5QxHPFfWIUmq3F4t3isvPwGEutGMphAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b863df9983c68f50bdfd78c6feaad389"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 05:54:23</sys_created_on>
+        <sys_id>be44d882838a8b90bdfd78c6feaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 05:54:23</sys_updated_on>
+        <ui_id>d99368a1-74e3-4a6d-8a65-de93969aad5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVwW7bMAz9lUJn17CSNItzG1oEO2wtkA69dK0gW3QiQJZcSU7rBfn3UZaTBl2DbcAuzSkiH6n3niT6fkukIHMypZBd5HRajul4PMqy0WxCi+m4oCMx5gATkhDNa0Ck54UC1i8SsuGqDcEXRnOsojnjYE2lWMYslGYDtsM/Ty04j2ghXaN4dzcULQfE2fKAKNdSCQuazO8fEtJwi9t4sGS+fZP6W9KKF6AQ+j2wPiHCd827sa/HtWfXMWGsCHyyhMCLBy0AiVRcOUhIzbXg3tiOzL1tMWCBixutugNiLbXHhiRgX5z8idvOsoCrAJWVEHOHJRsMi+Hqint+i51L39oBWq6NLMFFTwRUvFX+8jgWATeNl0bHkl7mUG1UW+vraAk5NNifD0ZahySgCToD80FGdbs2z8s9y4XUvSVDUpmSq8OKe29l0frAZ0tAQY2NWM2bRuoVa6zZyL4YudTpSuEirZR5xk2dXOmUl4F4irbydIHxqz58x60MKr5hGyzeJcR17lJx5161oInsqQ1MorJBA4s2hJLSysZ/xg02MNDdJfvXICDLT14sWrxepP4BuKOX0CAL0CuwP9osG4vtNh/NBMyAn4+yi+x8wmfiPP+EywkXlObFDDLBU+mhTg+lu91jpeRq7fc9LvEmeRCMpmVr0XSfxjwCGyuNlb6L0C8YfbTg8GCDcUwbdP50lz6NTSLi9xf6scX84zD585nvh8lCghLunUuwnyRQo4seWLwUb6bJkDy7G5LDRKH/a6LQadb/PtBcieI+/Fg5+oKcGDAPvwCLzQBWcAcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=be44d882838a8b90bdfd78c6feaad3fe"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:50</sys_created_on>
+        <sys_id>f463df9983c68f50bdfd78c6feaad387</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-13 09:10:13</sys_updated_on>
+        <ui_id>148e026f-ab91-48c0-80e1-9bf4b16ad6cf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPKEoIRYW3CYQ0qWultmIPXWU59g1Yc+LMdigM8d93kziB0a6jUh9Wabz5ftjnnJwjHnZECjIhQxBhNI5GPI7ieBCGg8thlIziJBqImAFEpE9ylgFOGuDaCDyvmSqrwm43NcAcCBoFvDQGchekSi5Xbr/HMSFtodh24aexwldSCRwjk4fHPimYwYsdGDLZnbTORaZYAgpHb1top1DdtqjOQvMyQ3hUtsUrvznznd7nGXZwqYIThX0CGwe5AASSMmWhTzKWC+a02ZKJMyUWkLu4ydW2m1jJ3DVEM7ax8ie+PAyruRSQGfcidEfqBWrK6Yw5doc3c1eaTi8tOdhGEwEpK5WbHteagZvCSZ03K44lqt3Wqszy60YR0l1w9D1KiyCgqHhWyBta6d1KP922IOcyryXxFJXmTHUn5pyRSekqODsCCmqNM1YUMl/Swui1rJcRShYsFR7QH/oJ37RymQeMV7gDVJUFc6zP6vKCGVmR+ILX4PK+T+zWThWz9kAFNaQ/ygpJQ8xToLUKtQS0dkK1zI0s3Cd8ag0e+L7vvR8OXnUYHAxVW94eeR85O1oWiB2+lWEYi4pA76s235H6c/P/bfxtyTgDd5uMuQQl7AtEfDIcZIjTAW2I/R6Oe9/sLXyzy8e7BSQahfXvf0z+3ZgkF6/ZjY8P7jq68xCVDY3GuBWNKQOjU0VD2vxLPI/JvK2/LQ9nAGzzcF9/+JcBt5E4rV0d7/aum4aPwsW7JeHyI2XA0/jwIfiT9R9/AREeu+QfCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f463df9983c68f50bdfd78c6feaad387"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e863df9983c68f50bdfd78c6feaad339^sys_idNOT INb863df9983c68f50bdfd78c6feaad377"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ccfc471183868f50bdfd78c6feaad315</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Flight Disruption Recovery Flow">e863df9983c68f50bdfd78c6feaad339</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:50</sys_created_on>
+        <sys_id>b863df9983c68f50bdfd78c6feaad377</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:58</sys_updated_on>
+        <ui_id>928de8ea-2050-4a8d-97ea-4ad119b8e0da</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miK/jQt6qVpUq3V2ltOrLqYoWe0msMzZnm6Qcyn+/dSC06mOfYMe7szODGZnpfdd792xunJN7zTa/XyMmdcDofWQaWmQbJj22jkXsCKoP9TgWeVqu67Rc8bKoVoXguKrrdbrKKkj49zItvpVNvEVurHDnM40K6ToFw8vXGfhBKmFxFtmBJW0eLduMn46koAVpJZoqTSqeZ2WeJUm2LtK6zOs0EzmgKIlQQY2KWh9md5/M+qELpZ0kzMCPeWa7oPQIIrIkYvjmUQuk9Q0ohxFrQQvwxg5s421PgEUQj1oNS8dBak90LPS+OfmPNqZJEhobJEMcp8Ol3M05TnBzBx6eiJr73s6t/GAkRzdFIbCBXvnbj9jU8Nh5afQ04qFW12mj+lb/mpJgC8H1sxHSOxKBXTAapM8+mqeDOW2vKu+lvoQyHyrDQS0VeG9l3fugZ2SosCWiXQtdJ/V+11lzlJdh0tLGe0VF3ChzoqXhisbAg/CYcoX4nvC7C/wCVgYXP4mGhs8Rc4O7VeDcuxcKcfe3D0omZ7OH3RRDGOFWdv6GFhxxlnt+Dbd+4l4y5dKRhOeAPVz/lXAw0A2S/CN0MvZPEP+Onf8DOAnc8HUDAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e863df9983c68f50bdfd78c6feaad339</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_id>2863df9983c68f50bdfd78c6feaad350</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e863df9983c68f50bdfd78c6feaad339</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:49</sys_created_on>
+        <sys_id>2863df9983c68f50bdfd78c6feaad36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-12 11:53:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e863df9983c68f50bdfd78c6feaad339"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>e65acb1183468f50bdfd78c6feaad308</sys_id>
+        <latest_snapshot>e863df9983c68f50bdfd78c6feaad339</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-04-17-2026_04-29-2026_2044.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=e65acb1183468f50bdfd78c6feaad308^sys_idNOT IN4563df9983c68f50bdfd78c6feaad3b3"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"4563df9983c68f50bdfd78c6feaad3b3","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>e65acb1183468f50bdfd78c6feaad308</plan_id>
+        <snapshot>29b8250e83860f90bdfd78c6feaad3b6</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-12 11:53:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4563df9983c68f50bdfd78c6feaad3b3</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 06:48:59</sys_updated_on>
+        <trigger display_value="">fec0288a838e8b90bdfd78c6feaad35e</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=e65acb1183468f50bdfd78c6feaad308"/>
+</record_update>

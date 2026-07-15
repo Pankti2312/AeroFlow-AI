@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="disruption_type" table="x_1920019_aerofl_0_flight_disruption" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>disruption_type</element>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 10:59:21</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>disruption_type</sys_name>
+            <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+            <sys_update_name>sys_choice_x_1920019_aerofl_0_flight_disruption_disruption_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 10:59:21</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Airport Congestion</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 10:59:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 11:00:01</sys_updated_on>
+            <value>Airport Congestion</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Crew Availability</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 10:59:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 10:59:48</sys_updated_on>
+            <value>Crew Availability</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Medical Emergency</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 11:00:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 11:00:28</sys_updated_on>
+            <value>Medical Emergency</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 11:00:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 11:00:37</sys_updated_on>
+            <value>Other</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Security Issue</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 11:00:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 11:00:16</sys_updated_on>
+            <value>Security Issue</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Technical Issue</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 10:59:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 10:59:37</sys_updated_on>
+            <value>Technical Issue</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>disruption_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Weather</label>
+            <language>en</language>
+            <name>x_1920019_aerofl_0_flight_disruption</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-11 10:59:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-11 10:59:24</sys_updated_on>
+            <value>Weather</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1920019_aerofl_0.recovery_request_user" name="x_1920019_aerofl_0.recovery_request_user">b19586cd8346c750bdfd78c6feaad3da</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-11 11:35:27</sys_created_on>
+        <sys_id>319586cd8346c750bdfd78c6feaad3dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b19586cd8346c750bdfd78c6feaad3da</sys_name>
+        <sys_package display_value="AeroFlow AI" source="x_1920019_aerofl_0">faf4afe883468f10bdfd78c6feaad35d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AeroFlow AI">faf4afe883468f10bdfd78c6feaad35d</sys_scope>
+        <sys_update_name>sys_embedded_help_role_319586cd8346c750bdfd78c6feaad3dd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-11 11:35:27</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

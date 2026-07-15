@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2735b5058302c750bdfd78c6feaad33a" label="Booking" max_length="40" name="x_1920019_aerofl_0_booking" type="collection">
+        <element choice="3" label="Booking Status" max_length="40" name="booking_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" value="Cancelled"/>
+                <element inactive_on_update="false" label="Pending" value="Pending"/>
+                <element inactive_on_update="false" label="Completed" value="Completed"/>
+                <element inactive_on_update="false" label="Confirmed" value="Confirmed"/>
+            </choice>
+        </element>
+        <element label="Booking Date" max_length="40" name="booking_date" type="glide_date_time"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" label="Travel Class" max_length="40" name="travel_class" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="First" value="First"/>
+                <element inactive_on_update="false" label="Business" value="Business"/>
+                <element inactive_on_update="false" label="Premium Economy" value="Premium Economy"/>
+                <element inactive_on_update="false" label="Economy" value="Economy"/>
+            </choice>
+        </element>
+        <element label="Flight" max_length="32" name="flight" reference="x_1920019_aerofl_0_flight" type="reference"/>
+        <element choice="3" label="Fare Type" max_length="40" name="fare_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Flexible" value="Flexible"/>
+                <element inactive_on_update="false" label="Award Ticket" value="Award Ticket"/>
+                <element inactive_on_update="false" label="Regular" value="Regular"/>
+            </choice>
+        </element>
+        <element label="Seat Number" max_length="40" name="seat_number" type="string"/>
+        <element label="Boarding Gate" max_length="40" name="boarding_gate" type="string"/>
+        <element label="Checked In" max_length="40" name="checked_in" type="boolean"/>
+        <element label="Passenger" max_length="32" name="passenger" reference="x_1920019_aerofl_0_passenger" type="reference"/>
+        <element display="true" label="PNR Number" max_length="40" name="pnr_number" type="string"/>
+        <index name="index">
+            <element name="flight"/>
+        </index>
+        <index name="index2">
+            <element name="passenger"/>
+        </index>
+    </element>
+</database>

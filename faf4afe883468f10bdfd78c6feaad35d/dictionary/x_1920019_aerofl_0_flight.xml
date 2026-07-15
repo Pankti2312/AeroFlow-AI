@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c6266f6483868f10bdfd78c6feaad3fd" label="Flight" max_length="40" name="x_1920019_aerofl_0_flight" type="collection">
+        <element label="Test Update" max_length="100" name="test_update" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Terminal" max_length="40" name="terminal" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Destination Airport" mandatory="true" max_length="40" name="destination_airport" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Origin Airport" mandatory="true" max_length="40" name="origin_airport" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Airline" mandatory="true" max_length="40" name="airline" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="Boarding" sequence="1" value="boarding"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="0" value="scheduled"/>
+                <element inactive_on_update="false" label="Delayed" sequence="2" value="delayed"/>
+                <element inactive_on_update="false" label="Departed" sequence="4" value="departed"/>
+                <element inactive_on_update="false" label="Arrived" sequence="5" value="arrived"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Flight Number" mandatory="true" max_length="40" name="flight_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Arrival Time" mandatory="true" max_length="40" name="arrival_time" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Gate Number" max_length="40" name="gate_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Departure Time" mandatory="true" max_length="40" name="departure_time" type="glide_date_time"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Aircraft Model" max_length="40" name="aircraft_model" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Delay Minutes" max_length="40" name="delay_minutes" type="integer"/>
+    </element>
+</database>

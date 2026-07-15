@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="54cc39058382c750bdfd78c6feaad3b7" label="Flight Disruption" max_length="40" name="x_1920019_aerofl_0_flight_disruption" type="collection">
+        <element label="Notes" max_length="8000" name="notes" type="html"/>
+        <element choice="1" label="Severity" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Critical" value="Critical"/>
+                <element inactive_on_update="false" label="Medium" value="Medium"/>
+                <element inactive_on_update="false" label="High" value="High"/>
+                <element inactive_on_update="false" label="Low" value="Low"/>
+            </choice>
+        </element>
+        <element label="Delay Minutes" max_length="40" name="delay_minutes" type="integer"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Flight" max_length="32" name="flight" reference="x_1920019_aerofl_0_flight" type="reference"/>
+        <element label="Actual Departure" max_length="40" name="actual_departure" type="glide_date_time"/>
+        <element label="Reported By" max_length="32" name="reported_by" reference="sys_user" type="reference"/>
+        <element choice="3" default="Other" label="Disruption Type" max_length="40" name="disruption_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Security Issue" value="Security Issue"/>
+                <element inactive_on_update="false" label="Technical Issue" value="Technical Issue"/>
+                <element inactive_on_update="false" label="Airport Congestion" value="Airport Congestion"/>
+                <element inactive_on_update="false" label="Crew Availability" value="Crew Availability"/>
+                <element inactive_on_update="false" label="Weather" value="Weather"/>
+                <element inactive_on_update="false" label="Medical Emergency" value="Medical Emergency"/>
+                <element inactive_on_update="false" label="Other" value="Other"/>
+            </choice>
+        </element>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed" value="Closed"/>
+                <element inactive_on_update="false" label="Open" value="Open"/>
+                <element inactive_on_update="false" label="Investigating" value="Investigating"/>
+                <element inactive_on_update="false" label="Resolved" value="Resolved"/>
+            </choice>
+        </element>
+        <element label="Reported On" max_length="40" name="reported_on" type="glide_date_time"/>
+        <element label="Expected Departure" max_length="40" name="expected_departure" type="glide_date_time"/>
+        <element label="Reason" max_length="40" name="reason" type="string"/>
+        <index name="index">
+            <element name="flight"/>
+        </index>
+        <index name="index2">
+            <element name="reported_by"/>
+        </index>
+    </element>
+</database>

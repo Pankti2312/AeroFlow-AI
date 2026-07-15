@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="63f28a8d8382c750bdfd78c6feaad3f6" label="Airport" max_length="40" name="x_1920019_aerofl_0_airport" type="collection">
+        <element label="State" max_length="40" name="state" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" value="Active"/>
+                <element inactive_on_update="false" label="Inactive" value="Inactive"/>
+            </choice>
+        </element>
+        <element label="City" max_length="40" name="city" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Airport Name" max_length="40" name="airport_name" type="string"/>
+        <element label="Country" max_length="40" name="country" type="string"/>
+        <element label="Terminal Count" max_length="40" name="terminal_count" type="integer"/>
+        <element label="Time Zone" max_length="40" name="time_zone" type="string"/>
+        <element display="true" label="Airport Code" max_length="40" name="airport_code" type="string"/>
+    </element>
+</database>
