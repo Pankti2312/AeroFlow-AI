@@ -1,37 +1,80 @@
 # ✈️ AeroFlow AI
+
 ### Intelligent Flight Disruption Recovery & Passenger Operations Management System
 
-> A production-inspired ServiceNow application that automates airline disruption management by intelligently handling flight delays, passenger recovery, operational coordination, and real-time monitoring through workflow automation.
+> An end-to-end ServiceNow application that automates airline disruption recovery by intelligently managing flight delays, passenger communication, recovery requests, ground operations, and real-time operational analytics through workflow automation.
+
+![ServiceNow](https://img.shields.io/badge/Platform-ServiceNow-blue)
+![Flow Designer](https://img.shields.io/badge/Automation-Flow%20Designer-green)
+![Platform Analytics](https://img.shields.io/badge/Analytics-Platform%20Analytics-orange)
+![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-black)
+![GitLab](https://img.shields.io/badge/Repository-GitLab-red)
+
+---
+
+# 🎥 Project Demonstration
+
+🎬 **Watch the complete project demo here**
+
+**Demo Video:** *(Add your YouTube / Google Drive / LinkedIn video link here)*
+
+The demonstration covers:
+
+- Flight Management
+- Passenger & Booking Management
+- Flight Disruption Creation
+- Automated Workflow Execution
+- Passenger Notification Generation
+- Recovery Request Creation
+- Ground Task Assignment
+- Platform Analytics Dashboard
 
 ---
 
 # 📖 Overview
 
-Airlines face significant operational challenges whenever flights are delayed, cancelled, or disrupted due to weather, technical issues, crew shortages, or security incidents. Managing these situations manually often results in delayed passenger communication, inconsistent recovery processes, operational inefficiencies, and increased customer dissatisfaction.
+AeroFlow AI is a production-inspired ServiceNow application designed to streamline airline disruption management through intelligent workflow automation.
 
-**AeroFlow AI** is an end-to-end ServiceNow application developed to streamline airline disruption management by automating critical operational workflows. The platform provides a centralized system for managing flights, disruptions, bookings, passenger notifications, recovery requests, and ground operations while offering real-time operational visibility through interactive dashboards.
+Whenever a flight is delayed or disrupted due to weather, technical failures, crew shortages, or operational issues, airlines must coordinate multiple teams to manage passenger communication, recovery services, and airport operations. Performing these tasks manually often results in delayed responses, inconsistent processes, and increased operational overhead.
 
-This project demonstrates how ServiceNow's low-code platform can be used to build enterprise-grade operational applications with workflow automation, reporting, and centralized data management.
+AeroFlow AI automates this entire recovery lifecycle by leveraging ServiceNow's low-code platform. The application updates flight information, identifies affected passengers, creates recovery requests, generates passenger notifications, assigns operational ground tasks, and provides real-time dashboards for monitoring recovery activities.
+
+This project demonstrates how ServiceNow can be used to build enterprise-grade workflow applications using custom tables, Flow Designer, reports, dashboards, and workflow automation.
+
+---
+
+# ⭐ Project Highlights
+
+- End-to-End ServiceNow Application
+- Enterprise-Style Airline Operations Management
+- Automated Flight Disruption Recovery Workflow
+- Custom Data Model with Multiple Related Tables
+- Flow Designer Automation
+- Platform Analytics Dashboard
+- GitLab & GitHub Source Control Integration
+- Production-Inspired Business Process Design
 
 ---
 
 # 🎯 Business Problem
 
-When a flight disruption occurs, multiple departments must coordinate simultaneously:
+Flight disruptions require multiple airline departments to coordinate simultaneously.
 
-- Operations team updates flight information
-- Customer service contacts passengers
-- Recovery teams arrange alternate travel
-- Ground staff prepare aircraft and airport operations
-- Management monitors ongoing recovery activities
+Typical manual processes involve:
 
-Managing these tasks manually introduces several challenges:
+- Updating flight information
+- Identifying affected passengers
+- Managing passenger recovery
+- Coordinating airport ground operations
+- Monitoring recovery progress
 
-- Delayed passenger notifications
+These manual processes often result in:
+
+- Delayed passenger communication
 - Slow recovery request processing
-- Poor coordination between departments
-- Lack of operational visibility
-- Increased workload for airline staff
+- Operational inefficiencies
+- Increased manual effort
+- Limited visibility into recovery activities
 - Reduced passenger satisfaction
 
 ---
@@ -40,159 +83,86 @@ Managing these tasks manually introduces several challenges:
 
 AeroFlow AI automates the disruption recovery lifecycle.
 
-Whenever a new flight disruption is reported, the system automatically:
+When a new flight disruption is reported, the application automatically:
 
-- Updates the flight status
-- Identifies all affected passengers
+- Updates the affected flight status
+- Identifies impacted passengers
 - Creates passenger notification records
-- Generates passenger recovery requests
-- Assigns ground operation tasks
+- Generates recovery requests
+- Assigns airport ground operation tasks
 - Updates operational dashboards in real time
 
-This minimizes manual effort and provides a structured recovery process.
+This significantly reduces manual effort while improving operational efficiency and passenger experience.
 
 ---
 
-# 🚀 Key Features
+# ✨ Features
 
 ## ✈ Flight Management
 
-Manage complete flight information including:
-
-- Flight Number
-- Airline
-- Aircraft Model
-- Origin Airport
-- Destination Airport
-- Departure Time
-- Arrival Time
-- Gate Number
-- Terminal
-- Delay Minutes
-- Flight Status
-
-Supported Flight Statuses:
-
-- Scheduled
-- Boarding
-- Delayed
-- Arrived
-- Cancelled
+Manage airline flight operations including flight schedules, airline details, airports, terminals, gates, aircraft information, delays, and flight status.
 
 ---
 
 ## ⚠ Flight Disruption Management
 
-Track and manage operational disruptions.
+Capture and manage operational disruptions such as:
 
-Supported Disruption Types:
-
-- Weather
-- Technical Issue
+- Weather Delays
+- Technical Issues
 - Crew Availability
-- Security Issue
-- Medical Emergency
-
-Each disruption includes:
-
-- Flight
-- Severity
-- Notes
-- Status
+- Security Incidents
+- Medical Emergencies
 
 ---
 
 ## 👤 Passenger Management
 
-Maintain passenger information including:
-
-- Passenger Profile
-- Contact Information
-- Passport Details
-- Loyalty Tier
-- Nationality
-- Gender
+Maintain passenger profiles including contact information, passport details, nationality, loyalty tier, and travel information.
 
 ---
 
 ## 🎫 Booking Management
 
-Manage flight bookings with:
-
-- Passenger
-- Flight
-- Seat Number
-- Travel Class
-- Booking Status
-- Check-in Status
+Manage passenger bookings, travel class, seat allocation, booking status, and flight mapping.
 
 ---
 
-## 🔔 Passenger Notifications
+## 🔔 Passenger Notification Management
 
-Automatically generate notification records for affected passengers.
-
-Supported Notification Status:
-
-- Pending
-- Sent
-- Read
-- Failed
+Automatically generate passenger notification records whenever a flight disruption affects booked passengers.
 
 ---
 
 ## 📋 Recovery Request Management
 
-Automatically create passenger recovery requests.
-
-Supported Recovery Types:
+Automatically create passenger recovery requests for services including:
 
 - Flight Rebooking
-- Meal Voucher
 - Hotel Accommodation
+- Meal Voucher
 - Refund Request
 - Lounge Access
 
-Supported Request Status:
-
-- Requested
-- In Progress
-- Completed
-- Rejected
-
 ---
 
-## 🛠 Ground Operations
+## 🛠 Ground Operations Management
 
-Automatically assign operational tasks.
-
-Supported Teams:
-
-- Cleaning Team
-- Fuel Team
-- Maintenance Team
-- Security Team
-- Catering Team
-- Baggage Team
-
-Supported Task Types:
+Automatically assign operational tasks to airport teams including:
 
 - Aircraft Cleaning
 - Cabin Inspection
-- Refuelling
-- Security Check
 - Catering
-- Baggage Loading
-- Baggage Unloading
+- Refuelling
+- Security Checks
+- Baggage Operations
 - Maintenance Inspection
 
 ---
 
 # ⚙ Workflow Automation
 
-The application uses **ServiceNow Flow Designer** to automate disruption recovery.
-
-## Flight Disruption Recovery Flow
+The core business process is implemented using **ServiceNow Flow Designer**.
 
 ### Trigger
 
@@ -201,7 +171,7 @@ Flight Disruption Created
 (Status = Open)
 ```
 
-### Automated Process
+### Automated Workflow
 
 ```
 Flight Disruption
@@ -213,41 +183,44 @@ Update Flight Status
 Lookup Booking Records
         │
         ▼
-Create Passenger Notification
+Identify Affected Passengers
         │
         ▼
-Create Recovery Request
+Create Passenger Notifications
         │
         ▼
-Create Ground Operation Tasks
+Generate Recovery Requests
         │
         ▼
-Operational Dashboard Updated
+Assign Ground Operation Tasks
+        │
+        ▼
+Update Operational Dashboard
 ```
 
 ---
 
 # 🗄 Database Design
 
-The application consists of the following custom tables:
+The application consists of multiple related custom tables.
 
-| Table | Purpose |
-|--------|----------|
-| Flight | Stores flight information |
-| Passenger | Stores passenger details |
-| Booking | Maps passengers to flights |
-| Flight Disruption | Records operational disruptions |
+| Table | Description |
+|--------|-------------|
+| Flight | Stores airline flight information |
+| Passenger | Stores passenger profiles |
+| Booking | Maps passengers with flights |
+| Flight Disruption | Stores disruption records |
 | Passenger Notification | Tracks passenger communication |
-| Recovery Request | Stores passenger recovery actions |
-| Ground Task | Manages airport operational tasks |
+| Recovery Request | Stores recovery actions |
+| Ground Task | Stores operational tasks |
 
 ---
 
-# 📊 Reporting & Analytics
+# 📊 Reports & Platform Analytics
 
-The application includes operational dashboards and reports for monitoring airline activities.
+The application includes multiple reports and an operational dashboard for monitoring airline activities.
 
-## Dashboard Widgets
+Dashboard includes:
 
 - Flights by Status
 - Flight Disruptions by Type
@@ -292,29 +265,16 @@ Notifications   Recovery Requests   Ground Tasks
 
 # 🛠 Technologies Used
 
-## Platform
-
-- ServiceNow PDI (Australia Release)
-
-## Development
-
-- ServiceNow Studio
-- Flow Designer
-
-## Database
-
-- ServiceNow Custom Tables
-
-## Analytics
-
-- Platform Analytics
-- Reports
-- Dashboards
-
-## Version Control
-
-- GitLab
-- GitHub
+| Category | Technology |
+|----------|------------|
+| Platform | ServiceNow Platform (Australia Release) |
+| Development | ServiceNow Studio |
+| Workflow Automation | Flow Designer |
+| Database | Custom Tables |
+| Reporting | Reports |
+| Analytics | Platform Analytics Dashboard |
+| Version Control | GitLab |
+| Repository | GitHub |
 
 ---
 
@@ -331,101 +291,102 @@ AeroFlow AI
 ├── Recovery Requests
 ├── Ground Tasks
 ├── Reports
-├── Dashboard
+├── Platform Analytics Dashboard
 └── Flow Designer
 ```
 
 ---
 
-# 🔄 End-to-End Process
+# 🔄 End-to-End Business Flow
 
-### Step 1
-
+```
 Create Flight
-
-↓
-
-### Step 2
-
+      │
+      ▼
 Create Passenger
-
-↓
-
-### Step 3
-
+      │
+      ▼
 Create Booking
+      │
+      ▼
+Report Flight Disruption
+      │
+      ▼
+Flight Status Updated
+      │
+      ▼
+Affected Passengers Identified
+      │
+      ▼
+Passenger Notifications Generated
+      │
+      ▼
+Recovery Requests Created
+      │
+      ▼
+Ground Tasks Assigned
+      │
+      ▼
+Dashboard Updated
+```
 
-↓
+---
 
-### Step 4
+# 💼 Skills Demonstrated
 
-Create Flight Disruption
-
-↓
-
-### Step 5
-
-System automatically updates Flight Status
-
-↓
-
-### Step 6
-
-Affected passengers are identified
-
-↓
-
-### Step 7
-
-Passenger Notifications are generated
-
-↓
-
-### Step 8
-
-Recovery Requests are created
-
-↓
-
-### Step 9
-
-Ground Tasks are assigned
-
-↓
-
-### Step 10
-
-Dashboard reflects updated operational data
+- Enterprise Application Development
+- Business Process Automation
+- Workflow Design
+- ServiceNow Studio
+- Flow Designer
+- Custom Table Design
+- Data Modeling
+- Platform Analytics
+- Report Development
+- Dashboard Design
+- Source Control Integration
+- GitLab & GitHub Collaboration
 
 ---
 
 # 📈 Business Benefits
 
 - Faster disruption response
-- Automated operational workflows
-- Improved passenger communication
+- Automated passenger recovery
+- Improved operational efficiency
 - Reduced manual effort
 - Better coordination across airport teams
-- Real-time operational monitoring
-- Centralized disruption management
-- Improved operational efficiency
+- Centralized airline operations
+- Real-time operational visibility
+- Enhanced passenger experience
 
 ---
 
 # 🔮 Future Enhancements
 
-Potential enhancements include:
+- Live Flight Status API Integration
+- Weather API Integration
+- Email & SMS Notifications
+- WhatsApp Integration
+- AI-based Disruption Prediction
+- AI-powered Recovery Recommendations
+- Passenger Self-Service Portal
+- Mobile Application
+- Predictive Maintenance
+- Airport Operations Integration
 
-- Airline API integration
-- Live Flight Status API
-- Weather API integration
-- Email & SMS notifications
-- WhatsApp integration
-- AI-powered disruption prediction
-- AI-based passenger recovery recommendations
-- Mobile application
-- Predictive maintenance
-- Integration with airport operational systems
+---
+
+# 📁 Repository Structure
+
+```
+AeroFlow-AI/
+│
+├── README.md
+├── demo/
+│   └── AeroFlowAI_Demo.mp4
+└── ServiceNow_Source/
+```
 
 ---
 
@@ -441,4 +402,4 @@ Parul University
 
 # 📄 License
 
-This project was developed as a personal learning and portfolio project to explore real-world enterprise application development using the ServiceNow platform.
+This project was developed as a personal portfolio project to explore enterprise application development and workflow automation using the ServiceNow platform.
