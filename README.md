@@ -294,7 +294,7 @@ Notifications   Recovery Requests   Ground Tasks
 
 ## Platform
 
-- ServiceNow (Australia Release)
+- ServiceNow PDI (Australia Release)
 
 ## Development
 
