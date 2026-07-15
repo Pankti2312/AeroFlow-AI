@@ -429,39 +429,6 @@ Potential enhancements include:
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of:
-
-- Dashboard
-- Flight Management
-- Passenger Management
-- Booking Management
-- Flight Disruption
-- Recovery Request
-- Passenger Notification
-- Ground Tasks
-- Flow Designer
-- Reports
-
-Example structure:
-
-```
-images/
-├── dashboard.png
-├── flights.png
-├── passengers.png
-├── bookings.png
-├── disruptions.png
-├── recovery_requests.png
-├── notifications.png
-├── ground_tasks.png
-├── flow_designer.png
-└── reports.png
-```
-
----
-
 # 👩‍💻 Developer
 
 **Pankti Parmar**
