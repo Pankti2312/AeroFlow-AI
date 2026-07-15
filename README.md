@@ -1,93 +1,477 @@
-# AeroFlow-AI
+# ✈️ AeroFlow AI
+### Intelligent Flight Disruption Recovery & Passenger Operations Management System
 
+> A production-inspired ServiceNow application that automates airline disruption management by intelligently handling flight delays, passenger recovery, operational coordination, and real-time monitoring through workflow automation.
 
+---
 
-## Getting started
+# 📖 Overview
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Airlines face significant operational challenges whenever flights are delayed, cancelled, or disrupted due to weather, technical issues, crew shortages, or security incidents. Managing these situations manually often results in delayed passenger communication, inconsistent recovery processes, operational inefficiencies, and increased customer dissatisfaction.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+**AeroFlow AI** is an end-to-end ServiceNow application developed to streamline airline disruption management by automating critical operational workflows. The platform provides a centralized system for managing flights, disruptions, bookings, passenger notifications, recovery requests, and ground operations while offering real-time operational visibility through interactive dashboards.
 
-## Add your files
+This project demonstrates how ServiceNow's low-code platform can be used to build enterprise-grade operational applications with workflow automation, reporting, and centralized data management.
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+---
+
+# 🎯 Business Problem
+
+When a flight disruption occurs, multiple departments must coordinate simultaneously:
+
+- Operations team updates flight information
+- Customer service contacts passengers
+- Recovery teams arrange alternate travel
+- Ground staff prepare aircraft and airport operations
+- Management monitors ongoing recovery activities
+
+Managing these tasks manually introduces several challenges:
+
+- Delayed passenger notifications
+- Slow recovery request processing
+- Poor coordination between departments
+- Lack of operational visibility
+- Increased workload for airline staff
+- Reduced passenger satisfaction
+
+---
+
+# 💡 Solution
+
+AeroFlow AI automates the disruption recovery lifecycle.
+
+Whenever a new flight disruption is reported, the system automatically:
+
+- Updates the flight status
+- Identifies all affected passengers
+- Creates passenger notification records
+- Generates passenger recovery requests
+- Assigns ground operation tasks
+- Updates operational dashboards in real time
+
+This minimizes manual effort and provides a structured recovery process.
+
+---
+
+# 🚀 Key Features
+
+## ✈ Flight Management
+
+Manage complete flight information including:
+
+- Flight Number
+- Airline
+- Aircraft Model
+- Origin Airport
+- Destination Airport
+- Departure Time
+- Arrival Time
+- Gate Number
+- Terminal
+- Delay Minutes
+- Flight Status
+
+Supported Flight Statuses:
+
+- Scheduled
+- Boarding
+- Delayed
+- Arrived
+- Cancelled
+
+---
+
+## ⚠ Flight Disruption Management
+
+Track and manage operational disruptions.
+
+Supported Disruption Types:
+
+- Weather
+- Technical Issue
+- Crew Availability
+- Security Issue
+- Medical Emergency
+
+Each disruption includes:
+
+- Flight
+- Severity
+- Notes
+- Status
+
+---
+
+## 👤 Passenger Management
+
+Maintain passenger information including:
+
+- Passenger Profile
+- Contact Information
+- Passport Details
+- Loyalty Tier
+- Nationality
+- Gender
+
+---
+
+## 🎫 Booking Management
+
+Manage flight bookings with:
+
+- Passenger
+- Flight
+- Seat Number
+- Travel Class
+- Booking Status
+- Check-in Status
+
+---
+
+## 🔔 Passenger Notifications
+
+Automatically generate notification records for affected passengers.
+
+Supported Notification Status:
+
+- Pending
+- Sent
+- Read
+- Failed
+
+---
+
+## 📋 Recovery Request Management
+
+Automatically create passenger recovery requests.
+
+Supported Recovery Types:
+
+- Flight Rebooking
+- Meal Voucher
+- Hotel Accommodation
+- Refund Request
+- Lounge Access
+
+Supported Request Status:
+
+- Requested
+- In Progress
+- Completed
+- Rejected
+
+---
+
+## 🛠 Ground Operations
+
+Automatically assign operational tasks.
+
+Supported Teams:
+
+- Cleaning Team
+- Fuel Team
+- Maintenance Team
+- Security Team
+- Catering Team
+- Baggage Team
+
+Supported Task Types:
+
+- Aircraft Cleaning
+- Cabin Inspection
+- Refuelling
+- Security Check
+- Catering
+- Baggage Loading
+- Baggage Unloading
+- Maintenance Inspection
+
+---
+
+# ⚙ Workflow Automation
+
+The application uses **ServiceNow Flow Designer** to automate disruption recovery.
+
+## Flight Disruption Recovery Flow
+
+### Trigger
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/pankti-group/aeroflow-ai.git
-git branch -M main
-git push -uf origin main
+Flight Disruption Created
+(Status = Open)
 ```
 
-## Integrate with your tools
+### Automated Process
 
-* [Set up project integrations](https://gitlab.com/pankti-group/aeroflow-ai/-/settings/integrations)
+```
+Flight Disruption
+        │
+        ▼
+Update Flight Status
+        │
+        ▼
+Lookup Booking Records
+        │
+        ▼
+Create Passenger Notification
+        │
+        ▼
+Create Recovery Request
+        │
+        ▼
+Create Ground Operation Tasks
+        │
+        ▼
+Operational Dashboard Updated
+```
 
-## Collaborate with your team
+---
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+# 🗄 Database Design
 
-## Test and Deploy
+The application consists of the following custom tables:
 
-Use the built-in continuous integration in GitLab.
+| Table | Purpose |
+|--------|----------|
+| Flight | Stores flight information |
+| Passenger | Stores passenger details |
+| Booking | Maps passengers to flights |
+| Flight Disruption | Records operational disruptions |
+| Passenger Notification | Tracks passenger communication |
+| Recovery Request | Stores passenger recovery actions |
+| Ground Task | Manages airport operational tasks |
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+---
 
-***
+# 📊 Reporting & Analytics
 
-# Editing this README
+The application includes operational dashboards and reports for monitoring airline activities.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## Dashboard Widgets
 
-## Suggestions for a good README
+- Flights by Status
+- Flight Disruptions by Type
+- Recovery Requests by Status
+- Passenger Notifications by Status
+- Ground Tasks by Team
+- Flights by Airline
+- Total Flights KPI
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+These visualizations provide operational insights for airline administrators and operations teams.
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+# 🏗 Application Architecture
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+```
+Passengers
+      │
+      ▼
+Bookings
+      │
+      ▼
+Flights
+      │
+      ▼
+Flight Disruptions
+      │
+      ▼
+Flow Designer
+      │
+ ┌───────────────┬──────────────────┬─────────────────┐
+ ▼               ▼                  ▼
+Notifications   Recovery Requests   Ground Tasks
+        │             │                 │
+        └─────────────┴─────────────────┘
+                      │
+                      ▼
+          Platform Analytics Dashboard
+```
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+---
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+# 🛠 Technologies Used
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## Platform
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+- ServiceNow (Australia Release)
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Development
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+- ServiceNow Studio
+- Flow Designer
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## Database
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+- ServiceNow Custom Tables
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+## Analytics
 
-## License
-For open source projects, say how it is licensed.
+- Platform Analytics
+- Reports
+- Dashboards
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## Version Control
+
+- GitLab
+- GitHub
+
+---
+
+# 📂 Application Modules
+
+```
+AeroFlow AI
+
+├── Flight Management
+├── Passenger Management
+├── Booking Management
+├── Flight Disruptions
+├── Passenger Notifications
+├── Recovery Requests
+├── Ground Tasks
+├── Reports
+├── Dashboard
+└── Flow Designer
+```
+
+---
+
+# 🔄 End-to-End Process
+
+### Step 1
+
+Create Flight
+
+↓
+
+### Step 2
+
+Create Passenger
+
+↓
+
+### Step 3
+
+Create Booking
+
+↓
+
+### Step 4
+
+Create Flight Disruption
+
+↓
+
+### Step 5
+
+System automatically updates Flight Status
+
+↓
+
+### Step 6
+
+Affected passengers are identified
+
+↓
+
+### Step 7
+
+Passenger Notifications are generated
+
+↓
+
+### Step 8
+
+Recovery Requests are created
+
+↓
+
+### Step 9
+
+Ground Tasks are assigned
+
+↓
+
+### Step 10
+
+Dashboard reflects updated operational data
+
+---
+
+# 📈 Business Benefits
+
+- Faster disruption response
+- Automated operational workflows
+- Improved passenger communication
+- Reduced manual effort
+- Better coordination across airport teams
+- Real-time operational monitoring
+- Centralized disruption management
+- Improved operational efficiency
+
+---
+
+# 🔮 Future Enhancements
+
+Potential enhancements include:
+
+- Airline API integration
+- Live Flight Status API
+- Weather API integration
+- Email & SMS notifications
+- WhatsApp integration
+- AI-powered disruption prediction
+- AI-based passenger recovery recommendations
+- Mobile application
+- Predictive maintenance
+- Integration with airport operational systems
+
+---
+
+# 📸 Screenshots
+
+Add screenshots of:
+
+- Dashboard
+- Flight Management
+- Passenger Management
+- Booking Management
+- Flight Disruption
+- Recovery Request
+- Passenger Notification
+- Ground Tasks
+- Flow Designer
+- Reports
+
+Example structure:
+
+```
+images/
+├── dashboard.png
+├── flights.png
+├── passengers.png
+├── bookings.png
+├── disruptions.png
+├── recovery_requests.png
+├── notifications.png
+├── ground_tasks.png
+├── flow_designer.png
+└── reports.png
+```
+
+---
+
+# 👩‍💻 Developer
+
+**Pankti Parmar**
+
+B.Tech – Computer Science Engineering (Artificial Intelligence)
+
+Parul University
+
+---
+
+# 📄 License
+
+This project was developed as a personal learning and portfolio project to explore real-world enterprise application development using the ServiceNow platform.
