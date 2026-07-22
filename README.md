@@ -16,7 +16,7 @@
 
 🎬 **Watch the complete project demo here**
 
-**Demo Video:** *(Add your YouTube / Google Drive / LinkedIn video link here)*
+**Demo Video:** **([https://drive.google.com/video-link](https://drive.google.com/file/d/1PwivLYLaapm8pLebk2zxNemKufIrrMhn/view?usp=drive_link))**
 
 The demonstration covers:
 
