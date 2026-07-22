@@ -377,19 +377,6 @@ Dashboard Updated
 
 ---
 
-# 📁 Repository Structure
-
-```
-AeroFlow-AI/
-│
-├── README.md
-├── demo/
-│   └── AeroFlowAI_Demo.mp4
-└── ServiceNow_Source/
-```
-
----
-
 # 👩‍💻 Developer
 
 **Pankti Parmar**
